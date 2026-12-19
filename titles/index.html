@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titles — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<h1>Titles</h1>
+<p class="meta">All 7,120 cartridge images in the corpus, by catalogue title. Search by name or game code;
+filter by region, SDK line or what the page contains. Click a column heading to sort.</p>
+
+<div class="controls">
+  <input id="q" type="search" placeholder="Search by title or game code…" aria-label="Search titles">
+  <select id="region" aria-label="Region"><option value="">All regions</option></select>
+  <select id="sdk" aria-label="NitroSDK line"><option value="">All NitroSDK lines</option></select>
+  <select id="flag" aria-label="Page contents"><option value="">Any contents</option><option value='m'>Has: Verified debug menu</option><option value='p'>Has: Verified special entry</option><option value='c'>Has: Verified button combination</option><option value='v'>Has: Validated save layout</option><option value='s'>Has: Screenshots</option><option value='u'>Has: Unverified candidates</option><option value='d'>Has: Decompiled</option><option value='x'>Has: Asset decode coverage</option><option value='!s'>Missing: Screenshots</option><option value='!u'>Missing: Unverified candidates</option><option value='!d'>Missing: Decompiled</option><option value='!x'>Missing: Asset decode coverage</option></select>
+  <select id="limit" aria-label="Rows shown"><option value="200">Show 200</option><option value="1000">Show 1,000</option><option value="10000">Show all</option></select>
+</div>
+<p class="meta" id="count">Loading the title index…</p>
+<div class="tablewrap"><table><thead><tr><th data-col='1' class='sortable'>Title</th><th data-col='6' class='sortable'>NitroSDK</th><th data-col='7' class='sortable'>On the page</th><th data-col='5' class='sortable'>Game code</th></tr></thead><tbody id="tbody"></tbody></table></div>
+<noscript><p>The searchable index needs JavaScript; the <a href="../families/index.html">families page</a> links every
+title without it.</p></noscript>
+<script src="../assets/titles-index.js"></script>
+<script>
+const D = window.TITLES || [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sortCol = 1, sortDir = 1;
+function fill(id, idx) {
+  const c = {};
+  for (const r of D) { const v = r[idx]; if (v) c[v] = (c[v] || 0) + 1; }
+  const sel = $(id);
+  Object.entries(c).sort((a, b) => b[1] - a[1]).forEach(([v, n]) => {
+    const o = document.createElement('option'); o.value = v; o.textContent = v + ' (' + n.toLocaleString() + ')'; sel.appendChild(o); });
+}
+function render() {
+  const q = $('q').value.trim().toLowerCase(), rg = $('region').value, sdk = $('sdk').value,
+        fl = $('flag').value, lim = parseInt($('limit').value, 10) || 200;
+  let m = D.filter(r => {
+    if (rg && r[2] !== rg) return false;
+    if (sdk && r[6] !== sdk) return false;
+    if (fl && (fl[0] === '!' ? r[7].includes(fl.slice(1)) : !r[7].includes(fl))) return false;
+    if (q && !(String(r[1]).toLowerCase().includes(q) || String(r[8]).toLowerCase().includes(q) ||
+               String(r[5]).toLowerCase().includes(q))) return false;
+    return true; });
+  m.sort((a, b) => String(a[sortCol]).localeCompare(String(b[sortCol])) * sortDir);
+  $('count').textContent = 'Showing ' + Math.min(m.length, lim).toLocaleString() + ' of ' + m.length.toLocaleString() +
+    ' matching titles (' + D.length.toLocaleString() + ' in the corpus)' +
+    (m.length === 0 && window.COVERAGE ? '. ' + window.COVERAGE : '');
+  $('tbody').innerHTML = m.slice(0, lim).map(r => '<tr><td><a href="' + encodeURIComponent(r[0]) + '.html">' + esc(r[1]) +
+    '</a> <span class="badge badge-slate">' + esc(r[2]) + '</span>' + (r[3] ? ' <span class="badge badge-blue">' + esc(r[3]) + '</span>' : '') +
+    (r[4] ? ' <span class="badge badge-amber">' + esc(r[4]) + '</span>' : '') +
+    (r[9] ? ' <span class="badge badge-slate">' + esc(r[9]) + '</span>' : '') +
+    (r[10] ? ' <span class="badge badge-slate" title="image id">' + esc(r[10]) + '</span>' : '') + '</td><td>' + esc(r[6] || '–') +
+    '</td><td>' + r[7].split('').map(f => '<span class="atom" title="' + esc((window.FLAGS || {})[f] || f) + '">' +
+    esc((window.FLAGS || {})[f] || f) + '</span>').join('') + '</td><td><code>' + esc(r[5]) + '</code></td></tr>').join('');
+}
+document.querySelectorAll('th[data-col]').forEach(th => th.addEventListener('click', () => {
+  const c = parseInt(th.dataset.col, 10); sortDir = (c === sortCol) ? -sortDir : 1; sortCol = c; render(); }));
+fill('region', 2); fill('sdk', 6);
+['q', 'region', 'sdk', 'flag', 'limit'].forEach(id => $(id).addEventListener(id === 'q' ? 'input' : 'change', render));
+render();
+</script>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

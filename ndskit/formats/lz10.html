@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LZ77 stream (type 0x10) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../../index.html">Home</a><a href="../../titles/index.html">Titles</a><a href="../../debug-menus.html">Debug menus</a><a href="../../saves/index.html">Saves</a><a href="../../overlays.html">Overlays</a><a href="../../engines/index.html">Engines &amp; SDK</a><a href="../../ndskit/index.html">ndskit & formats</a><a href="../../families/index.html">Families</a><a href="../../non-retail-cartridges.html">Non-retail</a><a href="../../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="../index.html">← Format reference</a></p>
+<h1>LZ77 stream (type 0x10)</h1>
+<p>Tagged LZ77 stream: a 4-byte header with the type in the low byte and a 24-bit decoded size, then flag bytes each governing eight literal or back-reference tokens.</p>
+<dl class='kv'><dt>Crate</dt><dd><code>nds-compress</code></dd><dt>Round trip</dt><dd>typed parse and write; no corpus re-encode measurement for this format on this site</dd><dt>Export</dt><dd>Decoded bytes</dd></dl>
+<h2>Documented vs inferred</h2>
+<div class="cols"><div><h3><span class="badge badge-emerald">Documented</span></h3><p class="meta">From official SDK structure, header and format definitions.</p><ul class="tight"><li>Stream header and token layout</li></ul></div>
+<div><h3><span class="badge badge-amber">Inferred</span></h3><p class="meta">Inferred from shipped game files; the parser rejects files that break these rules.</p><ul class="tight"><li>Trailing zero padding after the stream end is common and kept for exact writes</li><li>Re-encoding reproduces either identical bytes or a decode-equivalent stream; which one is recorded per sample</li></ul></div></div>
+
+<h2>Prevalence</h2>
+<div class='tablewrap'><table><thead><tr><th>Signature</th><th class='num'>Files</th><th class='num'>Titles</th><th class='num'>Title share</th><th>Versions</th><th>Compression</th><th>Where</th></tr></thead><tbody><tr><td><code>lz10</code></td><td class='num'>2,385,547</td><td class='num'>1,728</td><td class='num'>24.5%</td><td>–</td><td>–</td><td>–</td></tr></tbody></table></div>
+<p class="meta">Title share is out of the 7,052 titles in the format survey.</p>
+
+
+<h2>Coverage atoms</h2>
+<p class="meta">Behaviours of the format (variants, flags, bit depths, framing quirks) exercised by the maintainers'
+golden test files.</p>
+<h3><code>tagged-lz10</code> &middot; 8 golden samples</h3><div><span class='atom' title='8 sample(s)'>header:24-bit-size</span><span class='atom' title='7 sample(s)'>reencode:equivalent</span><span class='atom' title='1 sample(s)'>reencode:identical</span><span class='atom' title='4 sample(s)'>shipped:far-minimum-near</span><span class='atom' title='1 sample(s)'>shipped:min2-far</span><span class='atom' title='2 sample(s)'>shipped:min2-near</span><span class='atom' title='1 sample(s)'>shipped:none</span><span class='atom' title='7 sample(s)'>tail:none</span><span class='atom' title='1 sample(s)'>tail:zero-padding</span><span class='atom' title='8 sample(s)'>variant:lz10</span></div>
+
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

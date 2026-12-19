@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DAR4NDS v100 (Unknown) [b53e53c7] — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>DAR4NDS v100</h1>
+<p><span class='badge badge-slate' title='image id'>b53e53c7</span> <span class='badge badge-slate'>not in the name catalogue: shown under the cartridge header's own title</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/4a/4ab9bb2e929e36845e753ed1d70a98590ba2a7ca251dc2309db7ebf482212d43.webp' title='Open the full 256×384 frame'><img src='../assets/img/4a/4ab9bb2e929e36845e753ed1d70a98590ba2a7ca251dc2309db7ebf482212d43.thumb.webp' alt='DAR4NDS v100: Automated play-through · frame 1,480' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 1,480</figcaption></figure><figure><a href='../assets/img/64/641fb2513c5cdb50ca6c20c794a6d31fa88f22ea9e04a2ac5c5494590075cef3.webp' title='Open the full 256×384 frame'><img src='../assets/img/64/641fb2513c5cdb50ca6c20c794a6d31fa88f22ea9e04a2ac5c5494590075cef3.thumb.webp' alt='DAR4NDS v100: Exploration play · frame 590' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 590</figcaption></figure><figure><a href='../assets/img/d7/d71e63b3cfa43692e51b5bca49beae836dbf5c4f019c8c7a64f27f2fabe0b837.webp' title='Open the full 256×384 frame'><img src='../assets/img/d7/d71e63b3cfa43692e51b5bca49beae836dbf5c4f019c8c7a64f27f2fabe0b837.thumb.webp' alt='DAR4NDS v100: Exploration play · frame 390' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 390</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<p class='meta' id='verified'>No debug menu, password or button combination has been verified in the emulator for this title yet.</p>
+<h2 id="save-data">Save data</h2><p class='meta'>Save data analysis: <span class='badge badge-slate'>not analysed yet</span></p>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Hidden-content scan</h3><p>0 debug-keyword strings; 0 menu-like string tables; 0 overlays never seen loading in play; 0 scene ids the code never requests.</p><h3>Button combinations</h3><p>0 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 0 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device –, container guess <code>unknown</code>, checksums – (0 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Region</dt><dd>Unknown</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>DAR4NDS v100</code></dd><dt>Game code</dt><dd><code>DSAR</code> · <a href='../families/index.html#t-dar4nds-v100'>other releases</a></dd><dt>Maker code</dt><dd><code>52</code></dd><dt>Image id</dt><dd><code>DSAR-r0-b53e53c7d06937e9</code> <span class='meta'>(SHA-256 prefix <code>b53e53c7d06937e9</code>)</span></dd><dt>Image size</dt><dd>16.0 MiB</dd><dt>Header capacity / used</dt><dd>16.0 MiB · 15.7 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02100800</code> · RAM <code>0x02100000</code> · 129,821 B</dd><dt>ARM7 program</dt><dd>entry <code>0x037f8000</code> · RAM <code>0x037f8000</code> · 1,932 B</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 17 functions</dd><dt>NitroSDK</dt><dd>–</dd><dt>SDK version strings</dt><dd>–</dd><dt>Middleware and SDK libraries</dt><dd>–</dd><dt>Functions named</dt><dd>1 of 30 (3.3%)</dd><dt>SDK functions identified</dt><dd>1 of 30</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>Format census: <span class='badge badge-slate'>not analysed yet</span></p><h3>Asset decode coverage</h3><p class='meta'>Asset decoding: <span class='badge badge-slate'>not analysed yet</span></p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>1 of 1 objects exact</dd><dt>Re-encoded streams</dt><dd>–</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 3 distinct screens · 7,258 frames</dd><dt>Exploration play</dt><dd>15 episodes · 2 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><p class='meta'>None found.</p><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><ul class='tight'><li><a href='../titles/DSAR-r0-1e6bee35c9e1ade9.html'>DAR4NDS v100</a> <span class='badge badge-slate' title='image id'>1e6bee35</span> <span class='badge badge-slate'>not in the name catalogue: shown under the cartridge header's own title</span></li><li><a href='../titles/DSAR-r0-ccbfb621903bdbe1.html'>DAR4NDS v100</a> <span class='badge badge-slate' title='image id'>ccbfb621</span> <span class='badge badge-slate'>not in the name catalogue: shown under the cartridge header's own title</span></li><li><a href='../titles/DSAR-r0-e0e08deeab1e888a.html'>DAR4NDS v100</a> <span class='badge badge-slate' title='image id'>e0e08dee</span> <span class='badge badge-slate'>not in the name catalogue: shown under the cartridge header's own title</span></li></ul>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

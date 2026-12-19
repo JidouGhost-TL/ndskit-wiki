@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartridge filesystem (FNT/FAT) and overlay tables — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../../index.html">Home</a><a href="../../titles/index.html">Titles</a><a href="../../debug-menus.html">Debug menus</a><a href="../../saves/index.html">Saves</a><a href="../../overlays.html">Overlays</a><a href="../../engines/index.html">Engines &amp; SDK</a><a href="../../ndskit/index.html">ndskit & formats</a><a href="../../families/index.html">Families</a><a href="../../non-retail-cartridges.html">Non-retail</a><a href="../../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="../index.html">← Format reference</a></p>
+<h1>Cartridge filesystem (FNT/FAT) and overlay tables</h1>
+<p>The file name table (a directory tree of name runs), the file allocation table (start/end extents), and the ARM9/ARM7 overlay tables. Supports list, extract and a byte-identical repack.</p>
+<dl class='kv'><dt>Crate</dt><dd><code>nds-fs</code></dd><dt>Round trip</dt><dd>typed parse and write; no corpus re-encode measurement for this format on this site</dd><dt>Export</dt><dd>Directory tree; JSON file and overlay listings</dd></dl>
+<h2>Documented vs inferred</h2>
+<div class="cols"><div><h3><span class="badge badge-emerald">Documented</span></h3><p class="meta">From official SDK structure, header and format definitions.</p><ul class="tight"><li>FNT directory records and name-run encoding</li><li>FAT start/end extent pairs</li><li>Overlay table entry fields (id, RAM address and size, BSS size, static-initializer range, file id, compressed flag)</li></ul></div>
+<div><h3><span class="badge badge-amber">Inferred</span></h3><p class="meta">Inferred from shipped game files; the parser rejects files that break these rules.</p><ul class="tight"><li>Load slots and mutually-exclusive overlay pairs, from overlapping RAM ranges</li><li>Repack placement rule: a modified file stays in its slot (extent plus padding) when it fits, otherwise it is appended on a 512-byte boundary</li></ul></div></div>
+
+<h2>Prevalence</h2>
+<p class="meta">Not counted separately in the corpus survey.</p>
+
+
+
+<h2>Coverage atoms</h2>
+<p class="meta">Behaviours of the format (variants, flags, bit depths, framing quirks) exercised by the maintainers'
+golden test files.</p>
+<h3><code>rom-filesystem</code> &middot; 3 golden samples</h3><div><span class='atom' title='1 sample(s)'>fnt:root-only</span><span class='atom' title='2 sample(s)'>fnt:subdirectories</span><span class='atom' title='3 sample(s)'>growth:ok</span><span class='atom' title='1 sample(s)'>overlays:compressed</span><span class='atom' title='2 sample(s)'>overlays:none</span><span class='atom' title='1 sample(s)'>overlays:present</span></div>
+
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

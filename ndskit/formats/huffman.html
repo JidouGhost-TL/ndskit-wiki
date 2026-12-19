@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huffman stream (4-bit and 8-bit) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../../index.html">Home</a><a href="../../titles/index.html">Titles</a><a href="../../debug-menus.html">Debug menus</a><a href="../../saves/index.html">Saves</a><a href="../../overlays.html">Overlays</a><a href="../../engines/index.html">Engines &amp; SDK</a><a href="../../ndskit/index.html">ndskit & formats</a><a href="../../families/index.html">Families</a><a href="../../non-retail-cartridges.html">Non-retail</a><a href="../../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="../index.html">← Format reference</a></p>
+<h1>Huffman stream (4-bit and 8-bit)</h1>
+<p>Tagged Huffman stream with a serialized code tree and 4-bit or 8-bit symbols.</p>
+<dl class='kv'><dt>Crate</dt><dd><code>nds-compress</code></dd><dt>Round trip</dt><dd>typed parse and write; no corpus re-encode measurement for this format on this site</dd><dt>Export</dt><dd>Decoded bytes</dd></dl>
+<h2>Documented vs inferred</h2>
+<div class="cols"><div><h3><span class="badge badge-emerald">Documented</span></h3><p class="meta">From official SDK structure, header and format definitions.</p><ul class="tight"><li>Stream header and symbol widths</li></ul></div>
+<div><h3><span class="badge badge-amber">Inferred</span></h3><p class="meta">Inferred from shipped game files; the parser rejects files that break these rules.</p><ul class="tight"><li>Tree serialization order checked on re-encode</li></ul></div></div>
+
+<h2>Prevalence</h2>
+<div class='tablewrap'><table><thead><tr><th>Signature</th><th class='num'>Files</th><th class='num'>Titles</th><th class='num'>Title share</th><th>Versions</th><th>Compression</th><th>Where</th></tr></thead><tbody><tr><td><code>huff8</code></td><td class='num'>32,686</td><td class='num'>272</td><td class='num'>3.9%</td><td>–</td><td>–</td><td>–</td></tr><tr><td><code>huff4</code></td><td class='num'>10,381</td><td class='num'>124</td><td class='num'>1.8%</td><td>–</td><td>–</td><td>–</td></tr></tbody></table></div>
+<p class="meta">Title share is out of the 7,052 titles in the format survey.</p>
+
+
+<h2>Coverage atoms</h2>
+<p class="meta">Behaviours of the format (variants, flags, bit depths, framing quirks) exercised by the maintainers'
+golden test files.</p>
+<h3><code>tagged-huff</code> &middot; 9 golden samples</h3><div><span class='atom' title='9 sample(s)'>header:24-bit-size</span><span class='atom' title='8 sample(s)'>reencode:equivalent</span><span class='atom' title='1 sample(s)'>reencode:identical</span><span class='atom' title='9 sample(s)'>shipped:huffman-layout</span><span class='atom' title='9 sample(s)'>tail:none</span><span class='atom' title='1 sample(s)'>variant:huff4</span><span class='atom' title='8 sample(s)'>variant:huff8</span></div>
+
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

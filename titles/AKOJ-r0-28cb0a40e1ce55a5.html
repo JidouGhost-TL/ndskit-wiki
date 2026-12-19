@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2 (Japan) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2</h1>
+<p><span class='badge badge-slate'>Japan</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/1b/1ba9d29cdb15e032527a82ebecae79deb8e3dc6a5e5ceeec8d8cb9d47fe9ae3a.webp' title='Open the full 256×384 frame'><img src='../assets/img/1b/1ba9d29cdb15e032527a82ebecae79deb8e3dc6a5e5ceeec8d8cb9d47fe9ae3a.thumb.webp' alt='Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2: Title screen · frame 780 · overlays 243 loaded' loading='lazy' width='128' height='192'></a><figcaption>Title screen · frame 780 · overlays 243 loaded</figcaption></figure><figure><a href='../assets/img/a6/a60e438d1737e283dc2c1e1af32d5c0fa659f566132317dc7252e11df8576437.webp' title='Open the full 256×384 frame'><img src='../assets/img/a6/a60e438d1737e283dc2c1e1af32d5c0fa659f566132317dc7252e11df8576437.thumb.webp' alt='Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2: Automated play-through · frame 990' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 990</figcaption></figure><figure><a href='../assets/img/32/328b8d044e5efe0cbd8440fb784e4d8775060932567cf4ea245936b86ae20140.webp' title='Open the full 256×384 frame'><img src='../assets/img/32/328b8d044e5efe0cbd8440fb784e4d8775060932567cf4ea245936b86ae20140.thumb.webp' alt='Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2: Exploration play · frame 3,536 · overlays 64 loaded' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 3,536 · overlays 64 loaded</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<p class='meta' id='verified'>No debug menu, password or button combination has been verified in the emulator for this title yet.</p>
+<h2 id="save-data">Save data</h2><dl class='kv'><dt>Backup device</dt><dd>EEPROM · 65,536 B</dd></dl>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>DEBUG MENU</td><td>reached, but without a usable proof screenshot</td><td>orphaned scene id + compiled-out print</td></tr><tr><td>ユーショースル’ト＿ツワモノノアカシ＿グレイテストプレイヤーカ’ードガ／モラエル’ンダヨ？
+＋＋</td><td>found in the code only</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>ソレジャ’ーユーショーノアカシ＿グレイテストプレイヤーカ’ードオ／*n*k2ニ／ワタサナ’クチャ／ネ’
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／ジョ’ニーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>found in the code only</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>サ’ッキ＿ネ’ブハカセニ／グレイテストチャンピオンカ’ードオ／オメデトーッテ／テワタサ’レタ
+＋＋</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>タ’シカ／ナカ’ソーワ／グレイテストプレ’イヤージャ／ナ’イシ＿イチバン／ヨワ’イハズダカラ＿ヨ’シッ
+＋＋</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>ソシテモチ’ロン／キミカラ’ダッテ／レアカ’ードオ／マモ’ッテ／ミセ’ル＿／グレイテストプレ’イヤートシテ／ネ
+＋＋</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>ムシバトルに　おとこも　おんなも
+かんけいないわ！
+めざせ！グレイテストチャンピオン！</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>&lt;\\Spd=70&gt;ムシバ’トルニ／オトコ’モ／オンナ’モ／カンケーナ’イワ？メザ’セ／グレイテストチャ’ンピオン＿</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>BATTLE TEST / ADV TEST / SOUND TEST </td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>パスワードをいれたい</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>*y*c2*tＧＣ*rグレイテストチャンピオン*e*c0なんだ！</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>ジャ’＿｜ジャ’ガ＿０｜サスガニ｜ソコマ’デワ｜チート｜ヤリスギデワ｜ナ’イノカ＿０｜ナ’ニモ｜ネ’ブハカセヲ｜ユーカ＿ムゴ’２！</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>*tＧＰ*rグレイテストプレイヤー*eとしてね！</td><td>not reached so far</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>*tＧＰ*rグレイテストプレイヤー*eなんだ</td><td>not reached so far</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>ウ’ッチート／バ’０トル</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>テストスタート！</td><td>found in the code only</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>めざせ！グレイテストチャンピオン！ / &lt;\Spd=70&gt;ムシバ’トルニ／オトコ’モ／オンナ’モ／カンケーナ’イワ？メザ’セ／グレイテストチャ’ンピオン＿</td><td>judged a false positive</td><td>an overlay the game never loads (tried by loading it)</td></tr><tr><td>SOUND TEST  / ADV TEST / BATTLE TEST</td><td>judged a false positive</td><td>a screen object the game never creates (tried by creating it)</td></tr><tr><td>DEBUG MENU</td><td>judged a false positive</td><td>a screen object the game never creates (tried by creating it)</td></tr><tr><td>ジーピーワンカ’ードト　／
+グレイテストプレーヤーカ’ード　／ニ’マイオ／クミアワセ’ルト
+＋＋ / グレイテストチャンピオンカ’ードオ　／モラウコト’ガ　／デキ’ルンダ＿０ゼッタイニ　ゲ’ットシ％テ／オコ’ーネ？
+＋＋ / タ’ダ＿／　ジーピーワンカ’ードデ／
+グレイテストチャンピオンカ’ードオ／
+モラウト’キニワ／　チュ’ーイシテネ？
+＋＋ / ジーピーワンカ’ードオ　／ツカッテ／
+グレイテストチャ’ンピオンオ／モーシコ’ムトキワ　／チュ’ーイシテネ？
+＋＋ / ソレイガ’イニ／ニ’マイノ／グレイテストプレイヤーカ’ードガ／ヒツヨーナ’ンダ
+＋＋ / イ’ゼン　／イッカ’イデモ／ジーピーワンカ’ードデ／グレイテストチャ’ンピオンノ／シンセーオ　／シタコト’ガ　／ア’ルヒトワ……
+＋＋ / ニド’ト／　ジーピーワンカ’ードオ　／ツカッテ／グレイテストチャ’ンピオンノ　／シンセーオ／スルコト’ガ／デキ’ナインダヨ．
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>ジーピ’ー　／　トユ’ーノワ＿０グレイテストプレ’ーヤー　／ノコト’ダヨ？
+＋＋ / ソノ＿グレイテストプレ’ーヤーノアカシオ＿＿＿／
+グレイテストプレーヤーカ’ードッテ／ユ’ーンダ
+＋＋ / ソシテ＿０サ’ラニ　／　スゴ’イノガ＿グレイテストチャ’ンピオンナンダ
+＋＋ / ソシテ＿０ソノ’ヒトタチワ　／グレイテストチャンピオンカ’ードッテ　／　ユーカ’ードオ　／　モ’ッテルンダ
+＋＋ / コレワ　／　グレイテストプレイヤーカ’ードオ　／サ’ンマイ　／　アツメ’ルトモラエル＿０トッテモキチョーナカ’ードダヨ？
+＋＋ / マタ＿０／グレイテストプレーヤーカ’ードモ　／
+グレイテストチャンピオンカ’ードモ｜スキャ’ン／　デキ’ルンダヨ？
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>ソレジャ’ーユーショーノアカシ＿グレイテストプレイヤーカ’ードオ／*n*k2ニ／ワタサナ’クチャ／ネ’
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／ジョ’ニーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>&lt;\\Fir&gt;ソレド’コロカ／*nドノワ／グレイテストチャ’ンピオンデモ／ア’０ルカラ｜ジツリョクア’ルクワ／ネ’ー
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／イヌ’カイテンチョーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>サ’テ＿ト＿ソレ’ジャー／コレオワタスワ？グレイテストプレイヤーカ’ード＿ダイジ’ニシテ／ネ’
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／ミ’ナトリーダーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>デ’ワ＿ソノツ’ヨサオ／タタエ’ルベク＿コノ／グレイテストプレイヤーカ’ードオ／ココニ／オクルコト’ニシヨー
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ｜チョ’ーメイリーダーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>ジーピーワンカ’ードト／グレイテストプレイヤーカ’ード／ニ’マイオ／クミアワセ’ルト
+＋＋ / グレイテストチャンピオンカ’ードオ／モラウコト’ガ／デキ’ルンダ＿ゼッタイニ　ゲ’ットシテオコーネ？
+＋＋ / タ’ダ＿ジーピーワンカ’ードデ／グレイテストチャンピオンカ’ードオ／モラウト’キニワ／チュ’ーイシテネ？
+＋＋ / ジーピーワンカ’ードオ　ツカッテ／グレイテストチャ’ンピオンオ／モーシコ’ムトキワ／チュ’ーイシテネ？
+＋＋ / ソレイ’ガイニ／ニ’マイノ／グレイテストプレーヤーカ’ードガ／ヒツヨーナ’ンダ
+＋＋ / イ’ゼン／イッカ’イデモ／ジーピーワンカ’ードデ｜グレイテストチャ’ンピオンノ　シンセーオ／シタコト’ガ／ア’ルヒトワ
+＋＋ / ニド’ト／ジーピーワンカ’ードオ　ツカッテ｜グレイテストチャ’ンピオンノ　シンセイオ／スルコトガ／デキ’ナインダヨ．
+＋＋</td><td>not reached so far</td><td>–</td></tr><tr><td>コレデ／グレイテストプレイヤーカ’ードオ／ゲ’ットダネ？オメデトー＿モチ’ロン／チョ’ット／クヤシ’ーケド／サ’
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／ユリカモリ’ーダーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>–</td></tr><tr><td>ソレジャ’ー＿０イヨ’イヨ／オマチカネ＿グレイテストプレイヤーカ’ードオ／*n*k2ニ／プレ’ゼントスルヨ？
+＋＋ / *nワ／グレイテストプレイヤーカ’ードオ／ラジウムリ’ーダーカラ／モラッタ
+＋＋ / オヤ？*n*k2＿グレイテストプレイヤーカ’ードガ／サ’ンマイ／ソロ’ッタンジャナイカイ？
+＋＋ / *n*k1＿０ヨ’クガンバッタネ？グレイテストチャンピオンカ’ードト／コーカンシチャオ’ーカ／ナ’
+＋＋ / グレイテストプレイヤーカ’ード／サ’ンマイオ＿グレイテストチャンピオンカ’ードエ／ネ’ブハカセニ／コーカンシテモラッタ
+＋＋</td><td>not reached so far</td><td>–</td></tr><tr><td>ソレドコロカ　ドノハ
+グレイテストチャンピオンデモ
+アルカラ　ジツリョクアルクワネ～</td><td>judged a false positive</td><td>–</td></tr><tr><td>ソ’ーソー＿ソーイヤ／オレワ＿０グレイテストチャ’ンピオントユー／ヤ’０ツニナル／シカクガ／ア’ッタラシイ
+＋＋ / ソ’ーソー＿ソーイヤ／アタシワ＿０グレイテストチャ’ンピオン？ナンテモノ’ニナル／シカクガ／ア’ッタミタイ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>ア’ア＿グレイテストプレーヤーカ’ードオ／ワタスヤク’ワ／ブラ’ックハカセガ／オコナウハズ／ダ’ッタノデワ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>タ’シカ／ナカ’ソーワ／グレイテストプレ’イヤージャ／ナ’イシ＿イチバン／ヨワ’イハズダカラ＿ヨ’シッ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>ソイツノナマエワ／ハ’ヤト＿シップーノハ’ヤトト／ヨバレテル／グレイテストプレ’イヤーナンダ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>キット／タイカイニヒツヨーナ／グレイテストプレイヤーカ’ードモ
+＋＋</td><td>not reached so far</td><td>–</td></tr><tr><td>キャ’ッ＿フモトシ’ブニ／ス’ンデイテ／ソノウエ／グレイテストプレ’イヤーノ／コノアタシニ／カ’ツダナンテ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>サ’ッキ＿ネ’ブハカセニ／グレイテストチャンピオンカ’ードオ／オメデトーッテ／テワタサ’レタ
+＋＋</td><td>judged a false positive</td><td>–</td></tr><tr><td>&lt;\\Fir&gt;&lt;\\Echo&gt;コノタイカイデ／ユーショースレ’バ＿グレイテストプレイヤーカ’ードト＿モーヒト’ツノ／ビッグサプラ’イズ＿＿
+＋＋</td><td>not reached so far</td><td>–</td></tr><tr><td>&lt;\\monotone&gt;フフッ＿コノボクニワ／ツワモノノアカシ＿グレイテストプレイヤーカードガアル＿キミニワ／ナニガアルッテユーンダ
+＋＋</td><td>not reached so far</td><td>–</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>21 debug-keyword strings; 31 menu-like string tables; 242 overlays never seen loading in play; 932 scene ids the code never requests.</p><h3>Button combinations</h3><p>6 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>1 strong and 1 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 2 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device EEPROM_512KBITS, container guess <code>unknown</code>, checksums – (0 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Kouchuu Ouja Mushi King - Greatest Champion e no Michi 2 (Japan)</dd><dt>Region</dt><dd>Japan</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>MUSHI GC2</code></dd><dt>Game code</dt><dd><code>AKOJ</code> · <a href='../families/index.html#AKO'>other releases</a></dd><dt>Maker code</dt><dd><code>8P</code></dd><dt>Image id</dt><dd><code>AKOJ-r0-28cb0a40e1ce55a5</code> <span class='meta'>(SHA-256 prefix <code>28cb0a40e1ce55a5</code>)</span></dd><dt>Image size</dt><dd>128.0 MiB</dd><dt>Header capacity / used</dt><dd>128.0 MiB · 125.4 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02000800</code> · RAM <code>0x02000000</code> · 1,774,008 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 165,536 B</dd><dt>Filesystem</dt><dd>357 files in 27 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 5,473 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-3.0.30002.html'><code>3.0.30002</code></a></dd><dt>SDK version strings</dt><dd>3.0.30002 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a>, <a href='../engines/lib-sdk-sharp-shtts-1-1-1.html'><code>SDK+SHARP:SHTTS-1_1_1</code></a></dd><dt>Engine and middleware formats</dt><dd>–</dd><dt>Functions named</dt><dd>754 of 6,368 (11.8%)</dd><dt>SDK functions identified</dt><dd>359 of 6,368</dd><dt>Overlay loader family</dt><dd><a href='../engines/loader-91a65caccd63181f.html'><code>91a65caccd63181f</code></a></dd></dl>
+<h2 id="overlays">Overlays</h2><dl class='kv'><dt>ARM9 overlays</dt><dd>246 · 0 compressed · 0 with static initializers</dd><dt>Load slots</dt><dd>3 slots (largest holds 244) · 29,688 pairs that cannot be loaded together</dd><dt>Overlay RAM / BSS</dt><dd>4,221,504 B / 32 B</dd><dt>Seen loading in the emulator</dt><dd><b>5</b> of 246: 12, 64, 65, 243, 244</dd><dt>Load hooks agree with RAM contents</dt><dd>4 of 4</dd></dl>
+<h2 id="formats">Formats</h2><p class='meta'>111 cartridge files (495 including archive members). Compressed streams: <a href='../ndskit/formats/lz10.html'>lz10</a> 3.</p><div class='tablewrap'><table><thead><tr><th>NITRO format</th><th class='num'>Files</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>313</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>36</td></tr><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>34</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>1</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td></tr></tbody></table></div><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>496</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>387</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>109</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>387</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>313</td><td class='num'>313</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>313</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>36</td><td class='num'>36</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>36</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>34</td><td class='num'>34</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>34</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>109 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>386 of 386 objects exact</dd><dt>Re-encoded streams</dt><dd>lz10 2/2 exact</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 24 distinct screens · 7,342 frames · the game wrote a save</dd><dt>Exploration play</dt><dd>10 episodes · 21 distinct screens · 2 emulated minutes · 4 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>12</td><td class='num'>1</td></tr><tr><td>Source file paths</td><td>This title only</td><td class='num'>200</td><td class='num'>200</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>2</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><p class='meta'>No other release of this game in the corpus.</p>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

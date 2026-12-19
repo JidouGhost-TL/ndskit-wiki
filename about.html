@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — ndskit DS Reference</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="index.html">Home</a><a href="titles/index.html">Titles</a><a href="debug-menus.html">Debug menus</a><a href="saves/index.html">Saves</a><a href="overlays.html">Overlays</a><a href="engines/index.html">Engines &amp; SDK</a><a href="ndskit/index.html">ndskit & formats</a><a href="families/index.html">Families</a><a href="non-retail-cartridges.html">Non-retail</a><a href="about.html">About</a></nav>
+  </header>
+  <main>
+<h1>About this reference</h1>
+<h2>What "verified" means</h2>
+<ul class="tight">
+<li><b>Verified in the emulator</b>: a debug menu, special code (password, name or cheat entry) or button combination is shown as verified only when it was
+reproduced in the emulator and compared against a matched control run (the same start with the intervention left out,
+a wrong entry, or a different button combination) that does not produce the effect. For special codes the site shows
+the game's reaction in the frames; it does not interpret what the code is for.</li>
+<li><b>Validated save layout</b>: a save layout is shown only after it decoded every save the game wrote itself in the
+emulator and rejected a deliberately corrupted copy.</li>
+<li><b>Machine-checked</b>: rebuild and re-encode results are byte comparisons made by ndskit.</li>
+<li><b>Derived from executable analysis</b>: SDK versions, function names, overlay tables and format counts come from our
+own decompiles and the cartridge bytes; they describe the code and are not dynamic proofs.</li>
+<li><b>Unverified static candidates</b>: debug strings, menu leads, password routines and save routines found in the code
+but not (yet) confirmed. They are listed in a separate section on each game page and are never mixed into verified
+findings.</li>
+</ul>
+<p class="meta">Every verified finding is pinned to a hash-bound record of its evidence when the site is generated, and
+the page shows that record's id; a finding whose upstream check has not passed is left out rather than shown as
+uncertain. The records themselves (run logs and frame hashes) are kept by the maintainers and are not published on this
+site, so the id identifies a record but cannot be looked up here; the published evidence is the frames on the page.</p>
+<h2 id="reproducing">Reproducing a finding</h2>
+<ul class="tight">
+<li><b>Button combinations</b> are plain input: hold the listed buttons in the running game, on real hardware or in any
+emulator.</li>
+<li><b>Debug menus marked "reachable in the retail game with real input"</b> need only input; where the input is
+recorded it is shown on the game's page.</li>
+<li><b>Debug menus reached "by redirecting one call" or "behind a flag"</b> were reached by an emulator intervention: a
+value forced at a code address during a scripted run. The page shows that run as data under <i>Reproduction recipe</i>.
+It is not a ROM patch and cannot be done on real hardware; a debugger-capable emulator can replay it by hand.</li>
+<li><b>Special entries</b> are typed on the game's own name, password or code entry screen. The site shows the frames
+before and after; it does not yet say where in the game that screen is.</li>
+</ul>
+<h2 id="ndskit">What ndskit is</h2>
+<p>ndskit is a set of Rust libraries and a command-line tool for Nintendo DS cartridge images: it reads the cartridge
+header and filesystem, decodes and re-encodes the graphics, sound, text and archive formats, and rebuilds a cartridge
+image from its parts. The rebuild, re-encode and format figures on this site are its output across the corpus.
+ See <a href="ndskit/index.html">ndskit and the format reference</a>.</p>
+<h2 id="glossary">Glossary</h2>
+<dl class="kv">
+<dt>Corpus</dt><dd>the set of cartridge images analysed for this site (see <i>This build</i> for its size and coverage).</dd>
+<dt>ARM9 / ARM7</dt><dd>the console's two processors; a cartridge carries one program for each. The ARM9 program is the game.</dd>
+<dt>Overlay</dt><dd>a piece of program code a game loads into memory only while it needs it (a mode, a minigame, a menu).</dd>
+<dt>NitroSDK</dt><dd>the official software development kit games were built with; its version is read from the game's code.</dd>
+<dt>Decompile</dt><dd>our own reconstruction of readable code from the game's machine code, used to trace how things work.</dd>
+<dt>Asset object</dt><dd>one decoded unit inside a game file: an image, a palette, a sound, a model, a text table.</dd>
+<dt>Re-encode match / byte-identical</dt><dd>ndskit decoded the object and wrote it back, and the bytes equal the original.</dd>
+<dt>Rebuild</dt><dd>the whole cartridge image taken apart and put back together; identical means every byte matches.</dd>
+<dt>Framed only</dt><dd>the container around the data was recognised, the contents were not decoded.</dd>
+<dt>Matched control</dt><dd>a second emulator run that is the same except for the one thing being tested.</dd>
+<dt>Lead / static candidate</dt><dd>something found by reading the code (text, a button check) that has not been confirmed in a run.</dd>
+<dt>Release key</dt><dd>this site's id for one cartridge image: game code, revision and the first 16 hex digits of the image's SHA-256.</dd>
+<dt>Golden samples / coverage atoms</dt><dd>the maintainers' reference test files for a format, and the list of format behaviours those files exercise.</dd>
+</dl>
+<h2>This build</h2>
+<dl class='kv'><dt>Generated</dt><dd>2026-12-18 22:27:26 UTC</dd><dt>Titles</dt><dd>7,120</dd><dt>Evidence records</dt><dd>21,819: 7,119 cartridge rebuild results, 7,105 decompile quality checks, 7,099 asset re-encode results, 250 button combinations (mostly the ordinary soft reset), 174 debug menu entries, 68 special entries (one per code), 4 save layouts</dd></dl>
+<h2 id="emulator">Emulator configuration</h2>
+<dl class='kv'><dt>Core</dt><dd>DeSmuME (py-desmume 0.0.9)</dd><dt>BIOS</dt><dd>built-in HLE BIOS (no BIOS files)</dd><dt>Firmware</dt><dd>DeSmuME built-in default firmware</dd><dt>Clock</dt><dd>real-time clock fixed at 2000-01-01 00:00</dd></dl>
+<p class="meta">Every screenshot on this site was captured with this configuration. Thumbnails are reduced copies; the
+linked full frames are pixel-exact (lossless WebP) and show both screens.</p>
+<h2>Development remnants</h2>
+<p>The <i>Development remnants</i> section of a game page reports leftovers of development (source paths,
+version-control tags, toolchain strings, class names, debug text) as counts only; the scan's contents are not published.
+Separately, the debug-menu sections show the text a menu or lead is built on: what the game draws on screen (which can
+include a build date or revision number) and debug strings found in the code. Class and function names that are leads
+are replaced by a placeholder.</p><p>Categories:</p>
+<div class='tablewrap'><table><thead><tr><th>Category</th><th>Key</th></tr></thead><tbody><tr><td>Source file paths</td><td><code>source_path</code></td></tr><tr><td>Version-control tags</td><td><code>vcs_tag</code></td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td><code>toolchain</code></td></tr><tr><td>Class and symbol names</td><td><code>rtti</code></td></tr><tr><td>Debug text, print formats and assertions</td><td><code>debug_section</code></td></tr></tbody></table></div>
+<p class="meta">Scope says where the leftover comes from: SDK or middleware code, text common across many titles, shared
+by a few titles, or unique to the title.</p>
+<h2>Sources</h2>
+<p>Formats are derived from official SDK structure definitions and our own reverse engineering of the games, and are
+tested across the whole corpus. Titles and regions come from the public No-Intro catalogue names of the cartridge
+images.</p>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

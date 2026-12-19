@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mario vs. Donkey Kong - Mini-Land Mayhem! (USA, Rev 2, NDSi Enhanced, En,Fr,Es) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Mario vs. Donkey Kong - Mini-Land Mayhem!</h1>
+<p><span class='badge badge-slate'>USA</span> <span class='badge badge-blue'>Rev 2</span> <span class='badge badge-amber'>NDSi Enhanced</span> <span class='badge badge-slate'>En,Fr,Es</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/43/4349d68557df8577da310b581e583d990140b7379d92b5a82b31886bec0e511a.webp' title='Open the full 256×384 frame'><img src='../assets/img/43/4349d68557df8577da310b581e583d990140b7379d92b5a82b31886bec0e511a.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem!: Automated play-through · frame 1,260' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 1,260</figcaption></figure><figure><a href='../assets/img/30/30ff21f860f47aaa4239edd73a2d9b4c8e3448428201cf6e4e3ab5745a4c319b.webp' title='Open the full 256×384 frame'><img src='../assets/img/30/30ff21f860f47aaa4239edd73a2d9b4c8e3448428201cf6e4e3ab5745a4c319b.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem!: Automated play-through · frame 1,672 · overlays 0, 2, 3, 5 loaded' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 1,672 · overlays 0, 2, 3, 5 loaded</figcaption></figure><figure><a href='../assets/img/94/946ccc8a5e17e2e8e53699cfc57703ecd2908f33a71b6780d1a3ac9d439e5992.webp' title='Open the full 256×384 frame'><img src='../assets/img/94/946ccc8a5e17e2e8e53699cfc57703ecd2908f33a71b6780d1a3ac9d439e5992.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem!: Exploration play · frame 2,496 · overlays 0, 2, 5, 15 loaded' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 2,496 · overlays 0, 2, 5, 15 loaded</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<section class='verified' id='verified'><h2 id='debug-menus'>Debug menus</h2><h3 id="debug-menu-3">Test Menu / Init Global State / Test Edit <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>No retail path: reached by redirecting one call in the emulator</dd><dt>How it was reached</dt><dd>dead in retail: reached by rewriting the first request(8) at 0x20e68dc to scene 1; the Test Menu scene&#x27;s init and update run (frames 598, 625) and its text menu stays up; A highlights SINGLE PLAYER LEVELS, Down+A opens a SLOT 1-3 save-slot list. Matched control (no rewrite): neither handler runs, the retail title screen comes up.</dd><dt>What happened</dt><dd>b5m-testmenu: rewrite at frame 596, Test Menu init 598, update 625; b5m-testmenu-control: no hook hit</dd><dt>What keeps it hidden</dt><dd>orphaned scene id</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/59/5936984271f0d8f545be47049d391c0bf3c25fd733f6ae2720bfae37f4029416.webp' title='Open the full 256×384 frame'><img src='../assets/img/59/5936984271f0d8f545be47049d391c0bf3c25fd733f6ae2720bfae37f4029416.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem! debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/85/85233114944144a757c8294de5f4dfc6eeb5d3a832a3c77017230647a5553604.webp' title='Open the full 256×384 frame'><img src='../assets/img/85/85233114944144a757c8294de5f4dfc6eeb5d3a832a3c77017230647a5553604.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem! debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure><figure><a href='../assets/img/f5/f5b6bc35ea2a0ab77bfeaed951cf3a201e42b32ea2b12f4f0104f06905058242.webp' title='Open the full 256×384 frame'><img src='../assets/img/f5/f5b6bc35ea2a0ab77bfeaed951cf3a201e42b32ea2b12f4f0104f06905058242.thumb.webp' alt='Mario vs. Donkey Kong - Mini-Land Mayhem! debug menu: Screenshot 3' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 3</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+
+<details><summary>Why it is hidden (code detail)</summary><p>scene 0 (Init Global State) hands over with request(8 = Menu) at 0x20e68dc; no request site passes scene 1 (all scene-request sites enumerated; confirmed by the independent skeptic pass), so the Test Menu has no retail entry.</p></details>
+<details><summary>Reproduction recipe (scripted emulator run)</summary><p class='meta'>The record of the scripted emulator run that produced the frames, as data: <code>start</code> is the machine state, <code>hooks</code> are values the emulator forces at a code address (register or memory, addresses are for this exact cartridge image), <code>route</code> is the timed button input and capture points. A hook is an emulator intervention, not a ROM patch and not something a cartridge on real hardware can do; a debugger-capable emulator can replay it by setting the same values at the same addresses. No tool that replays this data is published yet.</p><pre><code>{
+ &quot;start&quot;: &quot;power-on&quot;,
+ &quot;hooks&quot;: [
+  {
+   &quot;at&quot;: &quot;0x20e68dc&quot;,
+   &quot;set&quot;: {
+    &quot;r0&quot;: &quot;0x1&quot;
+   },
+   &quot;once&quot;: true,
+   &quot;after_frame&quot;: 1,
+   &quot;when&quot;: [
+    {
+     &quot;reg&quot;: &quot;r0&quot;,
+     &quot;eq&quot;: &quot;0x8&quot;
+    },
+    {
+     &quot;mem&quot;: [
+      &quot;0x20e68dc&quot;,
+      &quot;f57afceb&quot;
+     ]
+    }
+   ]
+  }
+ ],
+ &quot;route&quot;: [
+  [
+   &quot;wait&quot;,
+   300
+  ],
+  [
+   &quot;shot&quot;,
+   &quot;t300&quot;
+  ],
+  [
+   &quot;shots_every&quot;,
+   600,
+   3,
+   &quot;w&quot;
+  ],
+  [
+   &quot;press&quot;,
+   &quot;a&quot;,
+   6,
+   90
+  ],
+  [
+   &quot;shot&quot;,
+   &quot;in_a&quot;
+  ],
+  [
+   &quot;press&quot;,
+   &quot;down&quot;,
+   6,
+   60
+  ],
+  [
+   &quot;shot&quot;,
+   &quot;in_down&quot;
+  ],
+  [
+   &quot;press&quot;,
+   &quot;a&quot;,
+   6,
+   120
+  ],
+  [
+   &quot;shot&quot;,
+   &quot;in_a2&quot;
+  ]
+ ]
+}</code></pre></details>
+<p class='meta'>Evidence record <code>fe2b30b6dcad7e65</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p></section>
+<h2 id="save-data">Save data</h2><dl class='kv'><dt>Backup device</dt><dd>EEPROM · 65,536 B</dd></dl>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>Test Menu</td><td>not reached so far</td><td>orphaned dispatcher id</td></tr><tr><td>Test Menu</td><td>not reached so far</td><td>a screen id the game never requests</td></tr><tr><td>WARP</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>text/Test.bmg / text_spa/Test.bmg / text_fra/Test.bmg</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>text/Test.bmg / text_fra/Test.bmg / text_spa/Test.bmg</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>text/Test.bmg / text_fra/Test.bmg / text_spa/Test.bmg / text/Test.bmg / text_spa/Test.bmg / text_fra/Test.bmg</td><td>judged a false positive</td><td>nothing: ordinary text, not a menu</td></tr><tr><td>Test Menu</td><td>judged a false positive</td><td>nothing: the normal game reaches it</td></tr><tr><td>StageSelect_Top_normal</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>strSoundTest</td><td>found in the code only</td><td>no way to trigger it was found</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>47 debug-keyword strings; 0 menu-like string tables; 11 overlays never seen loading in play; 621 scene ids the code never requests.</p><h3>Button combinations</h3><p>24 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 0 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device EEPROM_512KBITS, container guess <code>unknown</code>, checksums – (0 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Mario vs. Donkey Kong - Mini-Land Mayhem! (USA) (En,Fr,Es) (Rev 2) (NDSi Enhanced)</dd><dt>Region</dt><dd>USA</dd><dt>Languages</dt><dd>En, Fr, Es</dd><dt>Revision</dt><dd>2</dd><dt>Header title</dt><dd><code>MARIO VS DK</code></dd><dt>Game code</dt><dd><code>V2GE</code> · <a href='../families/index.html#V2G'>other releases</a></dd><dt>Maker code</dt><dd><code>01</code></dd><dt>Image id</dt><dd><code>V2GE-r2-0b3c6c9f02878802</code> <span class='meta'>(SHA-256 prefix <code>0b3c6c9f02878802</code>)</span></dd><dt>Image size</dt><dd>32.0 MiB</dd><dt>Header capacity / used</dt><dd>32.0 MiB · 30.5 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS and DSi (enhanced)</dd><dt>ARM9 program</dt><dd>entry <code>0x02004800</code> · RAM <code>0x02004000</code> · 543,360 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 168,092 B</dd><dt>Filesystem</dt><dd>535 files in 31 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 8,539 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-5.4.30002.html'><code>5.4.30002</code></a></dd><dt>SDK version strings</dt><dd>5.4.30002 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a>, <a href='../engines/lib-sdk-nintendo-dwc5-3-30054-20100706-1000-twldwc-5-3-patch1-sslgdb4.html'><code>SDK+NINTENDO:DWC5.3.30054.20100706.1000_TWLDWC_5_3_PATCH1_SSLGDB4</code></a>, <a href='../engines/lib-sdk-nintendo-wifi3-3-30052-201006221129.html'><code>SDK+NINTENDO:WiFi3.3.30052.201006221129</code></a>, <a href='../engines/lib-sdk-ubiquitous-cps.html'><code>SDK+UBIQUITOUS:CPS</code></a>, <a href='../engines/lib-sdk-ubiquitous-ssl.html'><code>SDK+UBIQUITOUS:SSL</code></a></dd><dt>Engine and middleware formats</dt><dd>–</dd><dt>Functions named</dt><dd>834 of 10,918 (7.6%)</dd><dt>SDK functions identified</dt><dd>422 of 10,918</dd><dt>Overlay loader family</dt><dd><a href='../engines/loader-3be2b7fb7b62ffeb.html'><code>3be2b7fb7b62ffeb</code></a></dd></dl>
+<h2 id="overlays">Overlays</h2><dl class='kv'><dt>ARM9 overlays</dt><dd>17 · 0 compressed · 6 with static initializers</dd><dt>Load slots</dt><dd>7 slots (largest holds 4) · 44 pairs that cannot be loaded together</dd><dt>Overlay RAM / BSS</dt><dd>1,645,216 B / 1,764,768 B</dd><dt>Seen loading in the emulator</dt><dd><b>6</b> of 17: 0, 1, 2, 3, 5, 15</dd><dt>Load hooks agree with RAM contents</dt><dd>4 of 6</dd></dl>
+<h2 id="formats">Formats</h2><p class='meta'>518 cartridge files (679 including archive members). Compressed streams: none.</p><div class='tablewrap'><table><thead><tr><th>NITRO format</th><th class='num'>Files</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>124</td></tr><tr><td>USSC</td><td class='num'>84</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>49</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>18</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>18</td></tr><tr><td><a href='../ndskit/formats/nftr.html'>NFTR</a></td><td class='num'>7</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td></tr><tr><td>USME</td><td class='num'>1</td></tr></tbody></table></div><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>680</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>255</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>340</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>340</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>124</td><td class='num'>124</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>124</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>49</td><td class='num'>49</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>49</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/mesg-bmg1.html'>MESG</a></td><td class='num'>33</td><td class='num'>33</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>33</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>18</td><td class='num'>18</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>18</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>18</td><td class='num'>18</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>18</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nftr.html'>NFTR</a></td><td class='num'>7</td><td class='num'>7</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>7</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/plain-text.html'>text</a></td><td class='num'>2</td><td class='num'>2</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>2</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/offset-table.html'>offset-table</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>425 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>339 of 339 objects exact</dd><dt>Re-encoded streams</dt><dd>–</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 8 distinct screens · 7,203 frames · the game wrote a save</dd><dt>Exploration play</dt><dd>12 episodes · 14 distinct screens · 2 emulated minutes · 6 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Common across many titles</td><td class='num'>19</td><td class='num'>3</td></tr><tr><td>Debug text, print formats and assertions</td><td>Shared by a few titles</td><td class='num'>228</td><td class='num'>4</td></tr><tr><td>Class and symbol names</td><td>This title only</td><td class='num'>5</td><td class='num'>0</td></tr><tr><td>Source file paths</td><td>Shared by a few titles</td><td class='num'>2</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>30</td><td class='num'>4</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>Common across many titles</td><td class='num'>1</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><ul class='tight'><li><a href='../titles/V2GE-r1-24d9a9eedd59da03.html'>Mario vs. Donkey Kong - Mini-Land Mayhem!</a> <span class='badge badge-slate'>USA</span> <span class='badge badge-blue'>Rev 1</span> <span class='badge badge-amber'>NDSi Enhanced</span> <span class='badge badge-slate'>En,Fr,Es</span></li><li><a href='../titles/V2GV-r0-ed624cfde236aa64.html'>Mario vs. Donkey Kong - Mini-Land Mayhem!</a> <span class='badge badge-slate'>Europe</span> <span class='badge badge-amber'>NDSi Enhanced</span> <span class='badge badge-slate'>En,Fr,De,Es,It</span></li><li><a href='../titles/V2GJ-r0-585b99cf18e41ce1.html'>Mario vs. Donkey Kong - Totsugeki! Mini-Land</a> <span class='badge badge-slate'>Japan</span> <span class='badge badge-amber'>NDSi Enhanced</span></li><li><a href='../titles/V9AE-r0-7befdbe2cadcb428.html'>Mario vs. Donkey Kong - Mini-Land Mayhem!</a> <span class='badge badge-slate'>USA</span> <span class='badge badge-amber'>Demo</span> <span class='badge badge-amber'>Kiosk</span> <span class='badge badge-amber'>NDSi Enhanced</span></li><li><a href='../titles/V9AV-r0-6480456d75db0aea.html'>Mario vs. Donkey Kong - Mini-Land Mayhem!</a> <span class='badge badge-slate'>Europe</span> <span class='badge badge-amber'>Demo</span> <span class='badge badge-amber'>Kiosk</span> <span class='badge badge-amber'>NDSi Enhanced</span></li></ul>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

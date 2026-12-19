@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backward LZ (compressed overlays and ARM9 module) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../../index.html">Home</a><a href="../../titles/index.html">Titles</a><a href="../../debug-menus.html">Debug menus</a><a href="../../saves/index.html">Saves</a><a href="../../overlays.html">Overlays</a><a href="../../engines/index.html">Engines &amp; SDK</a><a href="../../ndskit/index.html">ndskit & formats</a><a href="../../families/index.html">Families</a><a href="../../non-retail-cartridges.html">Non-retail</a><a href="../../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="../index.html">← Format reference</a></p>
+<h1>Backward LZ (compressed overlays and ARM9 module)</h1>
+<p>Footer-described LZ compression that decodes from the end of a module towards its start, used for compressed overlays and the ARM9 static module (and some standalone files).</p>
+<dl class='kv'><dt>Crate</dt><dd><code>nds-compress</code></dd><dt>Round trip</dt><dd>typed parse and write; no corpus re-encode measurement for this format on this site</dd><dt>Export</dt><dd>Expanded module images</dd></dl>
+<h2>Documented vs inferred</h2>
+<div class="cols"><div><h3><span class="badge badge-emerald">Documented</span></h3><p class="meta">From official SDK structure, header and format definitions.</p><ul class="tight"><li>The overlay table&#x27;s compressed flag and compressed size</li></ul></div>
+<div><h3><span class="badge badge-amber">Inferred</span></h3><p class="meta">Inferred from shipped game files; the parser rejects files that break these rules.</p><ul class="tight"><li>Footer layout and decode direction, confirmed against RAM captured after the game expanded the module in the emulator</li><li>Encoder that reproduces the stored bytes</li></ul></div></div>
+
+<h2>Prevalence</h2>
+<p class="meta">Not counted separately in the corpus survey.</p>
+
+
+
+<h2>Coverage atoms</h2>
+<p class="meta">Behaviours of the format (variants, flags, bit depths, framing quirks) exercised by the maintainers'
+golden test files.</p>
+<h3><code>backward-overlay</code> &middot; 7 golden samples, 1 excluded</h3><div><span class='atom' title='1 sample(s)'>capture:matches</span><span class='atom' title='3 sample(s)'>cut:short-of-most-saving</span><span class='atom' title='4 sample(s)'>packed:suffix</span><span class='atom' title='3 sample(s)'>packed:whole</span><span class='atom' title='7 sample(s)'>reencode:ok</span><span class='atom' title='7 sample(s)'>shipped:identical</span><span class='atom' title='7 sample(s)'>stored:exact</span></div><h3><code>backward-arm9</code> &middot; 4 golden samples, 1 excluded</h3><div><span class='atom' title='1 sample(s)'>capture:matches</span><span class='atom' title='3 sample(s)'>module:compressed</span><span class='atom' title='1 sample(s)'>module:raw</span><span class='atom' title='4 sample(s)'>params:via-scan</span><span class='atom' title='3 sample(s)'>reencode:ok</span></div>
+
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

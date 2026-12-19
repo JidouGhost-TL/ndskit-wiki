@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COLORCROSS (Unknown) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>COLORCROSS</h1>
+<p><span class='badge badge-slate'>not in the name catalogue: shown under the cartridge header's own title</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><p class='meta'>Screenshots: <span class='badge badge-slate'>not analysed yet</span></p>
+<p class='meta' id='verified'>No debug menu, password or button combination has been verified in the emulator for this title yet.</p>
+<h2 id="save-data">Save data</h2><p class='meta'>Save data analysis: <span class='badge badge-slate'>not analysed yet</span></p>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Hidden-content scan</h3><p>1 debug-keyword strings; 0 menu-like string tables; 0 overlays never seen loading in play; 19 scene ids the code never requests.</p><h3>Button combinations</h3><p>1 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 0 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device –, container guess <code>unknown</code>, checksums – (0 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Region</dt><dd>Unknown</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>COLORCROSS</code></dd><dt>Game code</dt><dd><code>CCRE</code> · <a href='../families/index.html#t-colorcross'>other releases</a></dd><dt>Maker code</dt><dd><code>20</code></dd><dt>Image id</dt><dd><code>CCRE-r0-688c8f53847f7bbc</code> <span class='meta'>(SHA-256 prefix <code>688c8f53847f7bbc</code>)</span></dd><dt>Image size</dt><dd>8.0 MiB</dd><dt>Header capacity / used</dt><dd>8.0 MiB · 6.9 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02000800</code> · RAM <code>0x02000000</code> · 282,968 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 156,528 B</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 2,030 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-5.3.30006.html'><code>5.3.30006</code></a></dd><dt>SDK version strings</dt><dd>5.3.30006 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a></dd><dt>Functions named</dt><dd>219 of 3,024 (7.2%)</dd><dt>SDK functions identified</dt><dd>143 of 3,024</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>Format census: <span class='badge badge-slate'>not analysed yet</span></p><h3>Asset decode coverage</h3><p class='meta'>Asset decoding: <span class='badge badge-slate'>not analysed yet</span></p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>0 of 1 objects exact</dd><dt>Re-encoded streams</dt><dd>–</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached nothing · 1 distinct screens · 7,210 frames</dd><dt>Exploration play</dt><dd>12 episodes · 1 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Shared by a few titles</td><td class='num'>5</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>1</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>1</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><p class='meta'>No other release of this game in the corpus.</p>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

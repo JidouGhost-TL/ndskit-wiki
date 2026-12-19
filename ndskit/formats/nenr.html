@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NENR entity — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../../index.html">Home</a><a href="../../titles/index.html">Titles</a><a href="../../debug-menus.html">Debug menus</a><a href="../../saves/index.html">Saves</a><a href="../../overlays.html">Overlays</a><a href="../../engines/index.html">Engines &amp; SDK</a><a href="../../ndskit/index.html">ndskit & formats</a><a href="../../families/index.html">Families</a><a href="../../non-retail-cartridges.html">Non-retail</a><a href="../../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="../index.html">← Format reference</a></p>
+<h1>NENR entity</h1>
+<p>Entity resource binding cells to animation sequences (ENBK block).</p>
+<dl class='kv'><dt>Crate</dt><dd><code>nds-g2d-cell</code></dd><dt>Round trip</dt><dd>typed parse and write; no corpus re-encode measurement for this format on this site</dd><dt>Export</dt><dd>JSON</dd></dl>
+<h2>Documented vs inferred</h2>
+<div class="cols"><div><h3><span class="badge badge-emerald">Documented</span></h3><p class="meta">From official SDK structure, header and format definitions.</p><ul class="tight"><li>ENBK and entity structures</li></ul></div>
+<div><h3><span class="badge badge-amber">Inferred</span></h3><p class="meta">Inferred from shipped game files; the parser rejects files that break these rules.</p><ul class="tight"><li class='meta'>Nothing beyond the documented layout.</li></ul></div></div>
+<div class='callout'><b>Open:</b> Built from the definitions and a synthetic test; the base of the animation-index array has not been confirmed on shipped data.</div>
+<h2>Prevalence</h2>
+<div class='tablewrap'><table><thead><tr><th>Signature</th><th class='num'>Files</th><th class='num'>Titles</th><th class='num'>Title share</th><th>Versions</th><th>Compression</th><th>Where</th></tr></thead><tbody><tr><td><code>NENR</code></td><td class='num'>83</td><td class='num'>8</td><td class='num'>0.1%</td><td><code>0x0100</code></td><td>lz11, none</td><td>rom</td></tr></tbody></table></div>
+<p class="meta">Title share is out of the 7,052 titles in the format survey.</p>
+
+
+<h2>Coverage atoms</h2>
+<p class="meta">Behaviours of the format (variants, flags, bit depths, framing quirks) exercised by the maintainers'
+golden test files.</p>
+<p class="meta">No golden test files for this format yet.</p>
+
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

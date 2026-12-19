@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kim Possible - Kimmunicator (USA, En,Fr) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Kim Possible - Kimmunicator</h1>
+<p><span class='badge badge-slate'>USA</span> <span class='badge badge-slate'>En,Fr</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/ce/cee89cb5d2dd17fe62cda26bd220e00633e25f48882801e2e4513eb4c3dd7b94.webp' title='Open the full 256×384 frame'><img src='../assets/img/ce/cee89cb5d2dd17fe62cda26bd220e00633e25f48882801e2e4513eb4c3dd7b94.thumb.webp' alt='Kim Possible - Kimmunicator: Title screen · frame 750' loading='lazy' width='128' height='192'></a><figcaption>Title screen · frame 750</figcaption></figure><figure><a href='../assets/img/69/698d3f87500232c92cc1a504b6ec2901af0466a3f81c0107f847979f2d3729e6.webp' title='Open the full 256×384 frame'><img src='../assets/img/69/698d3f87500232c92cc1a504b6ec2901af0466a3f81c0107f847979f2d3729e6.thumb.webp' alt='Kim Possible - Kimmunicator: Exploration play · frame 1,356' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 1,356</figcaption></figure><figure><a href='../assets/img/17/17a30f2946aa4467c73bda67aab987a419a074cf9593067dba928e8857a7f016.webp' title='Open the full 256×384 frame'><img src='../assets/img/17/17a30f2946aa4467c73bda67aab987a419a074cf9593067dba928e8857a7f016.thumb.webp' alt='Kim Possible - Kimmunicator: Automated play-through · frame 799' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 799</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<section class='verified' id='verified'><h2 id='debug-menus'>Debug menus</h2><h3 id="debug-menu-4">MenuDebugModeBottom <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>No retail path: reached by redirecting one call in the emulator</dd><dt>What keeps it hidden</dt><dd>a call the game never makes (tried by redirecting one)</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/79/79fe3d781c60b21839e8324473cece62f408eb418ca87a3781cc9466c52f00ce.webp' title='Open the full 256×384 frame'><img src='../assets/img/79/79fe3d781c60b21839e8324473cece62f408eb418ca87a3781cc9466c52f00ce.thumb.webp' alt='Kim Possible - Kimmunicator debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/f9/f92de51420885e48e5cf6bc300004ca44d55a37a3e3d77bb3d03a92f7389001e.webp' title='Open the full 256×384 frame'><img src='../assets/img/f9/f92de51420885e48e5cf6bc300004ca44d55a37a3e3d77bb3d03a92f7389001e.thumb.webp' alt='Kim Possible - Kimmunicator debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<h3>Menu items</h3><ul class='tight'><li>CH LEVEL</li><li>ACT FREE CAM</li><li>INVINCIBLE</li><li>UNLOCK ALL GADG</li><li>RET TO</li><li>LEVEL: MOVEMENT TRAINING</li><li>BUILD: 3.02.008</li><li>FC:1926616 (frame counter)</li><li>POS: (-108478, -1084..) (position readout)</li></ul>
+<details><summary>Why it is hidden (code detail)</summary><p>executed call 0x202765c of 0x2062338 (0x1d8 bytes from the root) re-targeted to 0x2062160</p></details>
+<details><summary>Reproduction recipe (scripted emulator run)</summary><p class='meta'>The record of the scripted emulator run that produced the frames, as data: <code>start</code> is the machine state, <code>hooks</code> are values the emulator forces at a code address (register or memory, addresses are for this exact cartridge image), <code>route</code> is the timed button input and capture points. A hook is an emulator intervention, not a ROM patch and not something a cartridge on real hardware can do; a debugger-capable emulator can replay it by setting the same values at the same addresses. No tool that replays this data is published yet.</p><pre><code>{
+ &quot;start&quot;: &quot;power-on&quot;,
+ &quot;hooks&quot;: [
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x202765c&quot;,
+     &quot;bfea00eb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x202765c&quot;,
+     &quot;35eb00eb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x20275dc&quot;
+  },
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x202765c&quot;,
+     &quot;bfea00eb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x202765c&quot;,
+     &quot;35eb00eb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x202765c&quot;
+  }
+ ]
+}</code></pre></details>
+<p class='meta'>Evidence record <code>89796d095b516c61</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p></section>
+<h2 id="save-data">Save data</h2><dl class='kv'><dt>Backup device</dt><dd>EEPROM · 512 B</dd></dl>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>Act Free Cam / Invincible / Unlock all gadg</td><td>not reached so far</td><td>a screen object the game never creates (tried by creating it)</td></tr><tr><td>Act Free Cam / DeAct Free Cam</td><td>judged a false positive</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>MenuDebugModeBottom</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>5 debug-keyword strings; 2 menu-like string tables; 0 overlays never seen loading in play; 133 scene ids the code never requests.</p><h3>Button combinations</h3><p>5 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 0 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device EEPROM_4KBITS, container guess <code>new</code>, checksums <code>sum8</code> (1 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Kim Possible - Kimmunicator (USA) (En,Fr)</dd><dt>Region</dt><dd>USA</dd><dt>Languages</dt><dd>En, Fr</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>KIMMUNICATOR</code></dd><dt>Game code</dt><dd><code>AKPE</code> · <a href='../families/index.html#AKP'>other releases</a></dd><dt>Maker code</dt><dd><code>4Q</code></dd><dt>Image id</dt><dd><code>AKPE-r0-85f114200ac7696a</code> <span class='meta'>(SHA-256 prefix <code>85f114200ac7696a</code>)</span></dd><dt>Image size</dt><dd>16.0 MiB</dd><dt>Header capacity / used</dt><dd>16.0 MiB · 13.1 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x020abc30</code> · RAM <code>0x02000000</code> · 1,170,808 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 157,268 B</dd><dt>Filesystem</dt><dd>4 files in 1 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 4,956 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-2.0.30003.html'><code>2.0.30003</code></a></dd><dt>SDK version strings</dt><dd>2.0.30003 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd>–</dd><dt>Engine and middleware formats</dt><dd>–</dd><dt>Functions named</dt><dd>1,638 of 5,821 (28.1%)</dd><dt>SDK functions identified</dt><dd>288 of 5,821</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>4 cartridge files (28 including archive members). Compressed streams: none.</p><div class='tablewrap'><table><thead><tr><th>NITRO format</th><th class='num'>Files</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>19</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>2</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>2</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>2</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td></tr></tbody></table></div><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>29</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>27</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>2</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>27</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>19</td><td class='num'>19</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>19</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>2</td><td class='num'>2</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>2</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>2</td><td class='num'>2</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>2</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>2</td><td class='num'>2</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>2</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>2 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>25 of 25 objects exact</dd><dt>Re-encoded streams</dt><dd>–</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu · 6 distinct screens · 7,247 frames · the game wrote a save</dd><dt>Exploration play</dt><dd>12 episodes · 13 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Shared by a few titles</td><td class='num'>9</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>75</td><td class='num'>1</td></tr><tr><td>Class and symbol names</td><td>This title only</td><td class='num'>43</td><td class='num'>0</td></tr><tr><td>Source file paths</td><td>This title only</td><td class='num'>10</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>1</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><ul class='tight'><li><a href='../titles/AKPP-r0-9f348aab38109a94.html'>Kim Possible - Kimmunicator</a> <span class='badge badge-slate'>Europe</span> <span class='badge badge-slate'>En,Fr,De,Es,It</span></li></ul>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

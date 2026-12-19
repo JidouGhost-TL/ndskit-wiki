@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix (Japan) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix</h1>
+<p><span class='badge badge-slate'>Japan</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/75/756afbd78946383e07b5698d24642b99d9bf4e838d9d66f8d11103a34a4a9d6d.webp' title='Open the full 256×384 frame'><img src='../assets/img/75/756afbd78946383e07b5698d24642b99d9bf4e838d9d66f8d11103a34a4a9d6d.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix: Title screen · frame 840' loading='lazy' width='128' height='192'></a><figcaption>Title screen · frame 840</figcaption></figure><figure><a href='../assets/img/9f/9f06bc80b66dbcf0d5fc319668d20a105b37b3b017a974766e3bb6759b939898.webp' title='Open the full 256×384 frame'><img src='../assets/img/9f/9f06bc80b66dbcf0d5fc319668d20a105b37b3b017a974766e3bb6759b939898.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix: Exploration play · frame 3,538' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 3,538</figcaption></figure><figure><a href='../assets/img/21/213ad78af233b0da49e74aee44d3420aca898469216519ecd452f751bf8e277f.webp' title='Open the full 256×384 frame'><img src='../assets/img/21/213ad78af233b0da49e74aee44d3420aca898469216519ecd452f751bf8e277f.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix: Automated play-through · frame 870' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 870</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<section class='verified' id='verified'><h2 id='debug-menus'>Debug menus</h2><h3 id="debug-menu-11">DBG-SW / DBG-CHR / DGNテスト / SOUNDテスト / BTLテスト2 / 宝箱テスト / MOVIEテスト / 乱数テスト / 3Dテスト / OPテスト(工事中) <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>No retail path: reached by redirecting one call in the emulator</dd><dt>What keeps it hidden</dt><dd>a call the game never makes (tried by redirecting one)</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/2c/2c13588bc7fef8e3f793192c0e44006e22d4d7114bfcec27a2662233294cfc7c.webp' title='Open the full 256×384 frame'><img src='../assets/img/2c/2c13588bc7fef8e3f793192c0e44006e22d4d7114bfcec27a2662233294cfc7c.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/bc/bc54171d61890987b26d4f3ff85537159f89f517b74f711ac1a9e653791d17fa.webp' title='Open the full 256×384 frame'><img src='../assets/img/bc/bc54171d61890987b26d4f3ff85537159f89f517b74f711ac1a9e653791d17fa.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<h3>Menu items</h3><ul class='tight'><li>DGNテスト 01クレイディアの洞窟(正) 冒=1</li><li>キャラ画像 全キャラモード</li><li>SOUNDテスト</li><li>最初から</li><li>BTLテスト2 冒=1 TBL=001 (通常) [通常]</li><li>宝箱テスト</li><li>MOVIEテスト</li><li>DBG-SW</li><li>DBG-CHR</li><li>乱数テスト</li><li>3Dテスト</li><li>上下画面</li><li>SAVEDATA初期化</li><li>OPテスト(工事中)</li></ul>
+<details><summary>Why it is hidden (code detail)</summary><p>executed call 0x203a010 of 0x2010b4c (0x64 bytes from the root) re-targeted to 0x2010bb0</p></details>
+<details><summary>Reproduction recipe (scripted emulator run)</summary><p class='meta'>The record of the scripted emulator run that produced the frames, as data: <code>start</code> is the machine state, <code>hooks</code> are values the emulator forces at a code address (register or memory, addresses are for this exact cartridge image), <code>route</code> is the timed button input and capture points. A hook is an emulator intervention, not a ROM patch and not something a cartridge on real hardware can do; a debugger-capable emulator can replay it by setting the same values at the same addresses. No tool that replays this data is published yet.</p><pre><code>{
+ &quot;start&quot;: &quot;power-on&quot;,
+ &quot;hooks&quot;: [
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203a010&quot;,
+     &quot;e65affeb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203a010&quot;,
+     &quot;cd5affeb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203a00c&quot;
+  },
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203a010&quot;,
+     &quot;e65affeb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203a010&quot;,
+     &quot;cd5affeb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203a010&quot;
+  }
+ ]
+}</code></pre></details>
+<p class='meta'>Evidence record <code>ae39920278f9677d</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p><h3 id="debug-menu-16">Debug menu or debug display <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>Reachable in the retail game with real input</dd><dt>What keeps it hidden</dt><dd>hidden input sequence (retail)</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/ef/ef6a5b9816081926c27db2c65c2f03728832cd395024e3d05005d9cc73f88203.webp' title='Open the full 256×384 frame'><img src='../assets/img/ef/ef6a5b9816081926c27db2c65c2f03728832cd395024e3d05005d9cc73f88203.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/a6/a6dbc1bef19430134769f7ed3f9fe42bd37dd6d18a6d66a8a19efa914ec1ae29.webp' title='Open the full 256×384 frame'><img src='../assets/img/a6/a6dbc1bef19430134769f7ed3f9fe42bd37dd6d18a6d66a8a19efa914ec1ae29.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<h3>Menu items</h3><ul class='tight'><li>スクリプトデバッグメニュー</li><li>スクリプト状態の表示の切り替え</li><li>スクリプト実行ログを表示する</li><li>フロア階層を移動する</li><li>マップのフラグ情報を設定する</li><li>アイテムフラグ情報を設定する</li><li>パーティのステータスを変更する</li><li>オランダ商店アイテムの設定</li><li>召還師の契約設定</li></ul>
+<details><summary>Why it is hidden (code detail)</summary><p>Scene 0x10 (town; NitroMain switch case 0x10 -&gt; 0x020b398c, guided state 2, mode [0x021035cc]=0x4f) runs the pad handler 0x020b2978, which calls 0x020b1818 with the newly pressed word: it compares it with table 0x020cbb1c[idx] (idx byte +0x26f8; 18 u32 entries: UP DOWN Y Y DOWN DOWN DOWN LEFT UP LEFT UP DOWN Y Y LEFT DOWN X DOWN), resets idx on a mismatch, and after the 18th match toggles the enable byte +0x26f7 (sound 4 on, 9 off). The only other writer is the state-init routine 0x02019af0 (called from 0x02019c7c / 0x0203aca8), which clears it to 0 (the code may then need entering again).</p></details>
+
+<p class='meta'>Evidence record <code>5cc6b99737f626cd</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p><h3 id="debug-menu-25">BTLテスト2 / DBG-CHR / DBG-SW / MOVIEテスト / SOUNDテスト / 乱数テスト / 宝箱テスト <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>No retail path: reached by redirecting one call in the emulator</dd><dt>What keeps it hidden</dt><dd>a call the game never makes (tried by redirecting one)</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/2c/2c13588bc7fef8e3f793192c0e44006e22d4d7114bfcec27a2662233294cfc7c.webp' title='Open the full 256×384 frame'><img src='../assets/img/2c/2c13588bc7fef8e3f793192c0e44006e22d4d7114bfcec27a2662233294cfc7c.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/bc/bc54171d61890987b26d4f3ff85537159f89f517b74f711ac1a9e653791d17fa.webp' title='Open the full 256×384 frame'><img src='../assets/img/bc/bc54171d61890987b26d4f3ff85537159f89f517b74f711ac1a9e653791d17fa.thumb.webp' alt='Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<h3>Menu items</h3><ul class='tight'><li>DGNテスト 01クレイディアの洞窟(正) 冒=1</li><li>キャラ画像 全キャラモード</li><li>SOUNDテスト</li><li>最初から</li><li>BTLテスト2 冒=1 TBL=001 (通常) [通常]</li><li>宝箱テスト</li><li>MOVIEテスト</li><li>DBG-SW</li><li>DBG-CHR</li><li>乱数テスト</li><li>3Dテスト</li><li>上下画面</li><li>SAVEDATA初期化</li><li>OPテスト(工事中)</li></ul>
+<details><summary>Why it is hidden (code detail)</summary><p>executed call 0x203a010 of 0x2010b4c (0x64 bytes from the root) re-targeted to 0x2010bb0</p></details>
+<details><summary>Reproduction recipe (scripted emulator run)</summary><p class='meta'>The record of the scripted emulator run that produced the frames, as data: <code>start</code> is the machine state, <code>hooks</code> are values the emulator forces at a code address (register or memory, addresses are for this exact cartridge image), <code>route</code> is the timed button input and capture points. A hook is an emulator intervention, not a ROM patch and not something a cartridge on real hardware can do; a debugger-capable emulator can replay it by setting the same values at the same addresses. No tool that replays this data is published yet.</p><pre><code>{
+ &quot;start&quot;: &quot;power-on&quot;,
+ &quot;hooks&quot;: [
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203a010&quot;,
+     &quot;e65affeb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203a010&quot;,
+     &quot;cd5affeb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203a00c&quot;
+  },
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203a010&quot;,
+     &quot;e65affeb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203a010&quot;,
+     &quot;cd5affeb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203a010&quot;
+  }
+ ]
+}</code></pre></details>
+<p class='meta'>Evidence record <code>21edcc7a4a86b629</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p></section>
+<h2 id="save-data">Save data</h2><dl class='kv'><dt>Backup device</dt><dd>multiple</dd></dl>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>_CMD_debug_msg()</td><td>not reached so far</td><td>orphaned dispatcher id</td></tr><tr><td>_CMD_debug_type()</td><td>not reached so far</td><td>orphaned dispatcher id</td></tr><tr><td>_CMD_debug_msg()</td><td>not reached so far</td><td>a screen id the game never requests</td></tr><tr><td>_CMD_debug_type()</td><td>not reached so far</td><td>a screen id the game never requests</td></tr><tr><td>_CMD_debug_msg()</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>テスト２スクリプトを起動する / テスト３スクリプトを起動する / テスト４スクリプトを起動する / テスト５スクリプトを起動する / テストスクリプトを起動する</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>スクリプトデバッグメニュー</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>SOUNDテスト / BTLテスト2 / 宝箱テスト / MOVIEテスト / DBG-SW / DBG-CHR / 乱数テスト</td><td>not reached so far</td><td>nothing in the code refers to it</td></tr><tr><td>3D画面に文字を表示テスト</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>_CMD_debug_msg() / _CMD_debug_type() / _CMD_warp()</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>■■■　3Dテスト操作説明　■■■ / 3D画面に文字を表示テスト</td><td>judged a false positive</td><td>a call the game never makes (tried by redirecting one)</td></tr><tr><td>サウンドテストモードです</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>テスト２スクリプトを起動する / テスト３スクリプトを起動する / テスト４スクリプトを起動する / テスト５スクリプトを起動する / テストスクリプトを起動する</td><td>reached in the emulator, but no matched control run is recorded</td><td>a condition the game checks (tried by forcing it)</td></tr><tr><td>テストスクリプトを起動する / テスト２スクリプトを起動する / テスト３スクリプトを起動する / テスト４スクリプトを起動する / テスト５スクリプトを起動する</td><td>found in the code only</td><td>no code path to it was found</td></tr><tr><td>テストスクリプトを起動する / テスト２スクリプトを起動する / テスト３スクリプトを起動する / テスト４スクリプトを起動する / テスト５スクリプトを起動する</td><td>not reached so far</td><td>a condition the game checks (tried by forcing it)</td></tr><tr><td>テストスクリプトを起動する / テスト２スクリプトを起動する / テスト３スクリプトを起動する / テスト４スクリプトを起動する / テスト５スクリプトを起動する</td><td>reached in the emulator, but no matched control run is recorded</td><td>a condition the game checks (tried by forcing it)</td></tr><tr><td>スクリプトデバッグメニュー</td><td>found in the code only</td><td>no code path to it was found</td></tr><tr><td>スクリプトデバッグメニュー</td><td>not reached so far</td><td>a condition the game checks (tried by forcing it)</td></tr><tr><td>スクリプトデバッグメニュー</td><td>reached in the emulator, but no matched control run is recorded</td><td>a condition the game checks (tried by forcing it)</td></tr><tr><td>BTLテスト2 / DBG-CHR / DBG-SW / MOVIEテスト / 乱数テスト</td><td>not reached so far</td><td>a call the game never makes (tried by redirecting one)</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>34 debug-keyword strings; 9 menu-like string tables; 0 overlays never seen loading in play; 1,127 scene ids the code never requests.</p><h3>Button combinations</h3><p>5 places read the buttons; 1 button combinations and 1 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 3 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 1 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device –, container guess <code>new</code>, checksums <code>sum8</code> (2 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Elminage - Yami no Miko to Kamigami no Yubiwa - DS Remix (Japan)</dd><dt>Region</dt><dd>Japan</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>ELMINAGE_DS</code></dd><dt>Game code</dt><dd><code>CLMJ</code> · <a href='../families/index.html#CLM'>other releases</a></dd><dt>Maker code</dt><dd><code>ES</code></dd><dt>Image id</dt><dd><code>CLMJ-r0-a06612ece0b39d89</code> <span class='meta'>(SHA-256 prefix <code>a06612ece0b39d89</code>)</span></dd><dt>Image size</dt><dd>128.0 MiB</dd><dt>Header capacity / used</dt><dd>128.0 MiB · 95.2 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02000800</code> · RAM <code>0x02000000</code> · 995,000 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 159,528 B</dd><dt>Filesystem</dt><dd>4,738 files in 24 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 4,218 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-4.2.30001.html'><code>4.2.30001</code></a></dd><dt>SDK version strings</dt><dd>4.2.30001 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a></dd><dt>Engine and middleware formats</dt><dd><a href='../engines/crate-nds-media.html'><code>nds-media</code></a> (228)</dd><dt>Functions named</dt><dd>531 of 5,035 (10.5%)</dd><dt>SDK functions identified</dt><dd>401 of 5,035</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>4,738 cartridge files (4,738 including archive members). Compressed streams: <a href='../ndskit/formats/rle.html'>rl</a> 2,050.</p><div class='tablewrap'><table><thead><tr><th>NITRO format</th><th class='num'>Files</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/nitro-character.html'>NCOB</a></td><td class='num'>1,870</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>976</td></tr><tr><td><a href='../ndskit/formats/bmd0.html'>BMD0</a></td><td class='num'>441</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCSC</a></td><td class='num'>319</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCG</a></td><td class='num'>296</td></tr><tr><td><a href='../ndskit/formats/bca0.html'>BCA0</a></td><td class='num'>198</td></tr><tr><td><a href='../ndskit/formats/bma0.html'>BMA0</a></td><td class='num'>196</td></tr><tr><td><a href='../ndskit/formats/bta0.html'>BTA0</a></td><td class='num'>7</td></tr></tbody></table></div><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>4,739</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>4,544</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>195</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>4,544</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/nitro-character.html'>NCOB</a></td><td class='num'>1,870</td><td class='num'>1,870</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1,870</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCL</a></td><td class='num'>976</td><td class='num'>976</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>976</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/bmd0.html'>BMD0</a></td><td class='num'>441</td><td class='num'>441</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>441</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCSC</a></td><td class='num'>319</td><td class='num'>319</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>319</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/nitro-character.html'>NCCG</a></td><td class='num'>296</td><td class='num'>296</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>296</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/adx.html'>ADX</a></td><td class='num'>228</td><td class='num'>228</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>228</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/bca0.html'>BCA0</a></td><td class='num'>198</td><td class='num'>198</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>198</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/bma0.html'>BMA0</a></td><td class='num'>196</td><td class='num'>196</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>196</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/plain-text.html'>text</a></td><td class='num'>11</td><td class='num'>11</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>11</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/bta0.html'>BTA0</a></td><td class='num'>7</td><td class='num'>7</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>7</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/offset-table.html'>offset-table</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>195 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>4,544 of 4,544 objects exact</dd><dt>Re-encoded streams</dt><dd>rl 2,050/2,050 exact</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 13 distinct screens · 7,284 frames · the game wrote a save</dd><dt>Exploration play</dt><dd>10 episodes · 20 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Common across many titles</td><td class='num'>1</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>Shared by a few titles</td><td class='num'>2</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>8</td><td class='num'>1</td></tr><tr><td>Class and symbol names</td><td>This title only</td><td class='num'>3</td><td class='num'>0</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>14</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>Shared by a few titles</td><td class='num'>8</td><td class='num'>1</td></tr><tr><td>Version-control tags</td><td>Shared by a few titles</td><td class='num'>1</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><p class='meta'>No other release of this game in the corpus.</p>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

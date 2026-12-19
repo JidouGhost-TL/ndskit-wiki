@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr Bean (Europe, En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Mr Bean</h1>
+<p><span class='badge badge-slate'>Europe</span> <span class='badge badge-slate'>En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/a9/a9d0804ea16d9a3ca556d1a4ce111f93907cc60b158752291822a57658db4cc5.webp' title='Open the full 256×384 frame'><img src='../assets/img/a9/a9d0804ea16d9a3ca556d1a4ce111f93907cc60b158752291822a57658db4cc5.thumb.webp' alt='Mr Bean: Title screen · frame 1,200' loading='lazy' width='128' height='192'></a><figcaption>Title screen · frame 1,200</figcaption></figure><figure><a href='../assets/img/68/6836c6c02673a45cebe0ae46bc2e35ed18e03fbb679cfe5cf712594a355f8940.webp' title='Open the full 256×384 frame'><img src='../assets/img/68/6836c6c02673a45cebe0ae46bc2e35ed18e03fbb679cfe5cf712594a355f8940.thumb.webp' alt='Mr Bean: Exploration play · frame 2,680' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 2,680</figcaption></figure><figure><a href='../assets/img/5e/5e8b57923142bac401da591133e5dc46f181f7eef82675f69a4f66a6fd42321f.webp' title='Open the full 256×384 frame'><img src='../assets/img/5e/5e8b57923142bac401da591133e5dc46f181f7eef82675f69a4f66a6fd42321f.thumb.webp' alt='Mr Bean: Automated play-through · frame 1,320' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 1,320</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<section class='verified' id='verified'><h2 id='debug-menus'>Debug menus</h2><h3 id="debug-menu-5">Debug Menu <span class="badge badge-emerald">verified in emulator</span></h3>
+<dl class='kv'><dt>How reachable</dt><dd>Behind a flag or setting the retail game never sets</dd><dt>What keeps it hidden</dt><dd>a screen object the game never creates (tried by creating it)</dd></dl>
+<div class='gallery'><figure><a href='../assets/img/e0/e0a68286885b7758578cd315f89352ffd5dfa17abdce808b09c071663b4eb3c7.webp' title='Open the full 256×384 frame'><img src='../assets/img/e0/e0a68286885b7758578cd315f89352ffd5dfa17abdce808b09c071663b4eb3c7.thumb.webp' alt='Mr Bean debug menu: Screenshot 1' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 1</figcaption></figure><figure><a href='../assets/img/a9/a9d0804ea16d9a3ca556d1a4ce111f93907cc60b158752291822a57658db4cc5.webp' title='Open the full 256×384 frame'><img src='../assets/img/a9/a9d0804ea16d9a3ca556d1a4ce111f93907cc60b158752291822a57658db4cc5.thumb.webp' alt='Mr Bean debug menu: Screenshot 2' loading='lazy' width='128' height='192'></a><figcaption>Screenshot 2</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<h3>Menu items</h3><ul class='tight'><li>title &quot;Debug Menu&quot;</li><li>&quot;Level 1 of 13&quot; with pointer arrows</li><li>Theme: Garden</li><li>Name: The hunt begins!</li><li>A Select / B Back prompts</li><li>top screen: Mr Bean and Irma Gobb artwork</li></ul>
+<details><summary>Why it is hidden (code detail)</summary><p>executed call 0x203afd0 of sibling constructor 0x203b0a8 (table 0x2058158, 0 shared entries) re-pointed to constructor 0x204076c of table 0x20587a8</p></details>
+<details><summary>Reproduction recipe (scripted emulator run)</summary><p class='meta'>The record of the scripted emulator run that produced the frames, as data: <code>start</code> is the machine state, <code>hooks</code> are values the emulator forces at a code address (register or memory, addresses are for this exact cartridge image), <code>route</code> is the timed button input and capture points. A hook is an emulator intervention, not a ROM patch and not something a cartridge on real hardware can do; a debugger-capable emulator can replay it by setting the same values at the same addresses. No tool that replays this data is published yet.</p><pre><code>{
+ &quot;start&quot;: &quot;power-on&quot;,
+ &quot;hooks&quot;: [
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203afd0&quot;,
+     &quot;e51500eb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203afd0&quot;,
+     &quot;340000eb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203ad18&quot;
+  },
+  {
+   &quot;poke&quot;: [
+    [
+     &quot;0x203afd0&quot;,
+     &quot;e51500eb&quot;
+    ]
+   ],
+   &quot;when&quot;: {
+    &quot;mem&quot;: [
+     &quot;0x203afd0&quot;,
+     &quot;340000eb&quot;
+    ]
+   },
+   &quot;after_frame&quot;: 1,
+   &quot;at&quot;: &quot;0x203afd0&quot;
+  }
+ ]
+}</code></pre></details>
+<p class='meta'>Evidence record <code>e4be6077234a2e2b</code> (SHA-256 prefix of the hash-bound record of this finding's evidence).</p></section>
+<h2 id="save-data">Save data</h2><p class='meta'>Save data analysis: <span class='badge badge-slate'>not analysed yet</span></p>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>Debug_On</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>Bitmaps\\Debug.dbm / Bitmaps\\Debug.pal / Debug Menu</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>Debug_On</td><td>judged a false positive</td><td>nothing: the normal game reaches it</td></tr><tr><td>Debug Mode</td><td>not reached so far</td><td>a screen object the game never creates (tried by creating it)</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>5 debug-keyword strings; 2 menu-like string tables; 0 overlays never seen loading in play; 105 scene ids the code never requests.</p><h3>Button combinations</h3><p>6 places read the buttons; 0 button combinations and 0 sequences are tested in code, 0 look unusual.</p><h3>Passwords and codes</h3><p>0 strong and 0 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 0 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device –, container guess <code>new</code>, checksums <code>sum8</code> (1 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Mr Bean (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)</dd><dt>Region</dt><dd>Europe</dd><dt>Languages</dt><dd>En, Fr, De, Es, It, Nl, Pt, Sv, No, Da, Fi</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>MR BEAN</code></dd><dt>Game code</dt><dd><code>YMRP</code> · <a href='../families/index.html#YMR'>other releases</a></dd><dt>Maker code</dt><dd><code>MT</code></dd><dt>Image id</dt><dd><code>YMRP-r0-1cabea5e473f6fd8</code> <span class='meta'>(SHA-256 prefix <code>1cabea5e473f6fd8</code>)</span></dd><dt>Image size</dt><dd>16.0 MiB</dd><dt>Header capacity / used</dt><dd>16.0 MiB · 14.4 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02000800</code> · RAM <code>0x02000000</code> · 369,912 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 166,336 B</dd><dt>Filesystem</dt><dd>300 files in 14 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 1,061 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-3.2.30002.html'><code>3.2.30002</code></a></dd><dt>SDK version strings</dt><dd>3.2.30002 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a></dd><dt>Engine and middleware formats</dt><dd><a href='../engines/crate-nds-media.html'><code>nds-media</code></a> (37)</dd><dt>Functions named</dt><dd>462 of 1,964 (23.5%)</dd><dt>SDK functions identified</dt><dd>285 of 1,964</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>300 cartridge files (300 including archive members). Compressed streams: none.</p><p class='meta'>No NITRO-framed files.</p><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>301</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>50</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>251</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>50</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/riff.html'>RIFF</a></td><td class='num'>37</td><td class='num'>37</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>37</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/offset-table.html'>offset-table</a></td><td class='num'>11</td><td class='num'>11</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>11</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/plain-text.html'>text</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>251 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>50 of 50 objects exact</dd><dt>Re-encoded streams</dt><dd>–</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 13 distinct screens · 7,277 frames</dd><dt>Exploration play</dt><dd>9 episodes · 15 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Shared by a few titles</td><td class='num'>1</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>6</td><td class='num'>1</td></tr><tr><td>Source file paths</td><td>Shared by a few titles</td><td class='num'>49</td><td class='num'>1</td></tr><tr><td>Source file paths</td><td>This title only</td><td class='num'>6</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>1</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><p class='meta'>No other release of this game in the corpus.</p>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gakken DS - Shin TOEIC Test Kanzen Kouryaku (Japan) — ndskit DS Reference</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="../index.html" style="color:inherit">ndskit DS Reference</a></div>
+    <nav><a href="../index.html">Home</a><a href="../titles/index.html">Titles</a><a href="../debug-menus.html">Debug menus</a><a href="../saves/index.html">Saves</a><a href="../overlays.html">Overlays</a><a href="../engines/index.html">Engines &amp; SDK</a><a href="../ndskit/index.html">ndskit & formats</a><a href="../families/index.html">Families</a><a href="../non-retail-cartridges.html">Non-retail</a><a href="../about.html">About</a></nav>
+  </header>
+  <main>
+<p class="meta"><a href="index.html">← Titles</a></p>
+<h1>Gakken DS - Shin TOEIC Test Kanzen Kouryaku</h1>
+<p><span class='badge badge-slate'>Japan</span></p>
+<p class="toc"><a href='#screenshots'>Screenshots</a> <a href='#verified'>Verified findings</a> <a href='#candidates'>Unverified candidates</a> <a href='#save-data'>Save data</a> <a href='#cartridge'>Cartridge</a> <a href='#code'>Code and SDK</a> <a href='#overlays'>Overlays</a> <a href='#formats'>Formats</a> <a href='#rebuild'>Rebuild</a> <a href='#play'>Emulator play</a> <a href='#remnants'>Remnants</a> <a href='#other-releases'>Other releases</a></p>
+
+<h2 id="screenshots">Screenshots</h2><div class='gallery'><figure><a href='../assets/img/df/dff55e853cc053e63d6b2f54a0baf214335519b79d828b6ac575b404b6d60a10.webp' title='Open the full 256×384 frame'><img src='../assets/img/df/dff55e853cc053e63d6b2f54a0baf214335519b79d828b6ac575b404b6d60a10.thumb.webp' alt='Gakken DS - Shin TOEIC Test Kanzen Kouryaku: Title screen · frame 510' loading='lazy' width='128' height='192'></a><figcaption>Title screen · frame 510</figcaption></figure><figure><a href='../assets/img/75/7517bfac9b40c226511cece43951f3abc551c4d1059f8a8fbac5fa94bccf5ddf.webp' title='Open the full 256×384 frame'><img src='../assets/img/75/7517bfac9b40c226511cece43951f3abc551c4d1059f8a8fbac5fa94bccf5ddf.thumb.webp' alt='Gakken DS - Shin TOEIC Test Kanzen Kouryaku: Exploration play · frame 1,572' loading='lazy' width='128' height='192'></a><figcaption>Exploration play · frame 1,572</figcaption></figure><figure><a href='../assets/img/75/75edc0884b7043ce4fb50bb0a5c6e928ab1e482144383ed8d21f262cb20ee2b9.webp' title='Open the full 256×384 frame'><img src='../assets/img/75/75edc0884b7043ce4fb50bb0a5c6e928ab1e482144383ed8d21f262cb20ee2b9.thumb.webp' alt='Gakken DS - Shin TOEIC Test Kanzen Kouryaku: Automated play-through · frame 570' loading='lazy' width='128' height='192'></a><figcaption>Automated play-through · frame 570</figcaption></figure></div><p class='meta'>Click a thumbnail for the full, pixel-exact frame (both screens). Captured in DeSmuME (py-desmume 0.0.9) · built-in HLE BIOS (no BIOS files) · DeSmuME built-in default firmware.</p>
+<p class='meta' id='verified'>No debug menu, password or button combination has been verified in the emulator for this title yet.</p>
+<h2 id="save-data">Save data</h2><dl class='kv'><dt>Backup device</dt><dd>EEPROM · 8,192 B</dd></dl>
+<section class="candidates" id="candidates"><h2>Unverified Static Candidates</h2>
+<p class="meta">Found by analysing the code, or tried in the emulator without a matched control. None of this is
+confirmed; it is kept apart from the verified findings above.</p>
+<h3>Debug-menu leads</h3><p class='meta'>Each row is a lead the survey followed: text or a button check found in the code, what became of it, and what stands between it and the player (or what was tried to get past that). Rows judged a false positive are kept so the count is honest.</p><div class='tablewrap'><table><thead><tr><th>Lead found in the code</th><th>Status</th><th>What keeps it hidden</th></tr></thead><tbody><tr><td>実力診断は短時間であなたの実力を測るミニテストです。リスニングセクションとリーディングセクション合わせて20問が出題されます。 / 模擬試験は本番と同様の問題構成（200問・２時間）のテストです。終了時には予想スコアが算出されます。</td><td>judged a false positive</td><td>orphaned dispatcher id</td></tr><tr><td>実力診断は短時間であなたの実力を測るミニテストです。リスニングセクションとリーディングセクション合わせて20問が出題されます。 / 模擬試験は本番と同様の問題構成（200問・２時間）のテストです。終了時には予想スコアが算出されます。</td><td>not reached so far</td><td>a screen id the game never requests</td></tr><tr><td>彼女はクラスの者のテストを集めた。 / 彼は交通事故にあったという事実を隠していた。 / 会社は新しい薬を開発する計画を明らかにした。 / テストを受ける前にその課の復習をした。 / さらに、本コンテストの優勝者は50万円の賞金を獲得いたします。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>私はそれを徹底的にテストした。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>参加者はすべてドーピングテストを強制的に受ける必要がある。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>正解　(C)
+
+タイトルのProduct Testers Wantedから、すぐに正解がわかる。製品テストをしてくれる人を募集しているのだから、(C)以外は文意に合わない。 / 正解　(C)
+
+一般の人に家庭用清掃用品のテストを行ってもらうのだから、答えは(C)の「家庭で」。文中に何度もhouseholdという単語が出てきていることからも推測できるだろう。 / 正解　(A)
+
+第３段落に、Also, we are now offering printing and binding services.とある。printing and binding services は「印刷製本サービス」。(B)のsecretarial services は「秘書サービス」のことで、予約を取ったり、タイプしたりといった秘書がするような事務サービスを代行するもの。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>Star Cosmetics社はどんなことで有名ですか。
+
+(A) 専属の皮膚科医
+(B) 革新的なマーケティング戦略
+(C) 新しい研究開発施設
+(D) お肌でお悩みの方用のスキンケア商品 / What should the caller do in an emergency?
+
+(A) Leave a message
+(B) Call his secretary
+(C) Call his mobile
+(D) Contact his colleague / Who should call Kevin?
+
+(A) Those who cannot reach the secretary
+(B) Those who are in a hurry
+(C) Those who want refunds
+(D) Those whose calls concern the new software / 正解　(B)
+
+メッセージではcallという語は使われていないが、If this is an emergency「緊急の場合ならば」、please contact my secretary「私の秘書にご連絡ください」とあることから、(B)が正解。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>…を搾取する，食い物にする；…を開発する，利用する</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>経営陣は男性に対して何を要求していますか。
+
+(A) 新しいプロジェクトチームを発足させる
+(B) 新製品を開発する
+(C) 組織を合理化する
+(D) すべての出費を減らす / What is the man asking Lisa to do?
+
+(A) To attend tomorrow&#x27;s seminar
+(B) To call Mr. Green&#x27;s secretary
+(C) To take care of Mr. Green
+(D) To set up a desk and phone for Mr. Green / Why does Mr. Green&#x27;s secretary need Lisa&#x27;s extension number?
+
+(A) In case there is a change in travel plans
+(B) In case someone from his office needs to contact him
+(C) In case his doctor needs to contact him
+(D) In case of family emergencies</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>正解　(A)
+
+選択肢はすべて動詞の過去形でいずれも直後のoutと組み合わせた表現があるので、文意から判断する必要がある。主語the Urban Development Committee「都市開発委員会」と目的語an inquiry「調査、照会、審理」を適切に結びつけるのは(A)。carry out …「実行する、実施する、成し遂げる」。</td><td>judged a false positive</td><td>nothing in the code refers to it</td></tr><tr><td>King Foods
+
+６月１日
+関係各位:
+
+King Foodsでは、３月１日に発売するシリアルの新製品のマーケティングと広告宣伝を担当する広告代理店を求めています。選ばれた代理店には、当社の製品開発部、マーケティング部、宣伝部、広報部の担当者と密接に協力していただき、新製品の商品名、マーケティング・コンセプトおよびプラン、広告コンセプトおよびプラン、販促資料全般、そしてテレビCMを開発・製作していただきます。
+
+関心のある代理店様には、６月１０日、メイン通りの当社本社にて、マーケティング案を提示していただきます。必ずご予約ください。各社様ともプレゼンテーションの持ち時間は１５分、そのあとに１５分間の質疑応答セッションがあります。
+
+関心のある代理店様は、マーケティング部のTracy Wilson (987-0011 内線4329)まで詳細をお問い合わせください。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>Paul GreenがPeter Matthewsについて聞いたうわさはどんなことでしたか。
+
+(A) 多額の借金を抱えている。
+(B) ティーンエイジャー向けのブランドの開発に成功した。
+(C) 新しい職を探している。
+(D) 強烈な個性を持っている。</td><td>judged a false positive</td><td>nothing in the code refers to it</td></tr><tr><td>Matthews教授
+
+思い出していただけますでしょうか、私は先生のご指導のもとでマーケティング理論を専攻していた学生で、1992年の春に卒業しました。卒業の際、Mayfair Foods社でのマーケティングの仕事のオファーを引き受けました。私が主に担当しているのは市場での新製品のテストで、販売量と品質との両面から結果を分析しています。大学の研究プロジェクトで先生がきびしい訓練を課してくださったことが、Mayfair社のような企業が社員に求める質の高いレポートを作成するときに大きな助けとなりました。
+
+しかしながら、Mayfair社に勤務して３年が経ち、いまこそ新しいことに挑戦すべく行動する時だと感じております。現在Crisp Foods社が、国際市場を担当するマーケティングアシスタントを募集しています。この仕事に必要な経験は、Mayfairでの仕事から得てまいりました。また、国際市場で仕事をすることは、かねてより私の目標でもあります。
+
+この仕事に応募するに当たり、Crisp社は推薦状を提出するよう要求しています。お忙しいなか恐縮ですが、同封の書類にご記入のうえCrisp社の人事管理部まで直接ご郵送いただければ幸いです。お手間を省けたらと思い、先方の住所を書き入れた封筒を同封させていただきました。
+
+大変お忙しいこととは存じますが、先生ご自身からのご推薦によって、Crisp社に対して確実に私の長所をアピールできると思っております。ご高配のほど、よろしくお願い申し上げます。
+
+敬具
+
+Martha Newman / Toy Animationが公開買い付けのターゲットに
+
+Bells Co.はToy Animationに対し公開買い付けに乗り出すと発表した。８月以降、BellsはToy Animation買収に向けて交渉を続けてきたが、合併の詳細について両社とも合意に達することができず、交渉は決裂した。BellsはToy Animation株１株当り３０ドルを提示する予定。金曜の終値が１９ドル５０セントだったので、この価格は現在の株価のおよそ１．５倍に相当する。
+Bellsは現在、業界第３位の玩具メーカーだが、最近は魅力ある新製品がなく、昨年１年間で売上高は２０％落ち込んだ。Toy Animationはマンガの人気キャラクター数件の独占使用権を持っており、Bells経営陣は若い消費者たちを惹きつける商品を開発するためにこれらの独占権を使いたいと希望している。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>この広告の主旨は何ですか。
+
+(A) パートの従業員を見つけること
+(B) 事務所の掃除をしてくれる人を見つけること
+(C) ある会社の製品をテストしてくれる人を見つけること
+(D) テストを回収してくれる人を見つけること</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>W: Bobby、聞いてよ。私ね、この１８カ月株式投資をやっていて結構うまくいっていたのよ。損したときもあったけど、もうけの方が多かったのよね。
+M: それなのに、どうしてそんなに意気消沈しているんだよ。
+W: それでね、徐々に投資額を増やして、２カ月前にAllied Chemicalsを３０００株買ったの。この会社は癌の特効薬の開発に成功しそうだと思ってね。
+M: そういうことか。そのあとでニュースが出たんだね。Allied Chemicalsのデータが細工されていて、もうけが全部パーになったというわけか。</td><td>judged a false positive</td><td>nothing in the code refers to it</td></tr><tr><td>Sunlight Cosmetics 秋のメイクアップ： プレス発表会
+
+日時： ６月１５日(金) 10:00am - 3:00pm
+会場： Spencer Hotel(ローズ＆カーネーションの間)
+
+9:30am              - 報道関係者受付開始
+10:00am - 10:50am   - 取締役マーケティング部長John Donaldより歓迎のご挨拶
+                    - 秋の新作メイクアップ商品のプレゼンテーション
+                    - 製品開発部長Samantha Davidsonによるプレゼンテーション
+11:00am - 11:50am   - R&amp;Dによるスライドプレゼンテーション(話者未決定)
+
+0:00pm - 1:30pm     - 昼食
+1:30pm - 2:30pm     - 秋のメイクアップショー
+2:30pm - 3:00pm     - 質疑応答</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>bit:ram:0x0202cdf8:0x2000</td><td>not reached so far</td><td>a flag the game checks</td></tr><tr><td><i>button check in the code:</i> <code>Debug button + Select</code></td><td>not reached so far</td><td>a button combination</td></tr><tr><td>seq:ram:0x0207e9bc</td><td>not reached so far</td><td>a button sequence</td></tr><tr><td>質問はHow muchで始まり、新モデル発売に要したコストの金額をたずねている。正解の(B)は通貨単位が省略されているためややわかりづらいが、(A)は開発期間、(C)は開発にかかわった技術者の数を答えているので、消去法により正解を引き出すこ / 選択肢はすべて動詞の過去形でいずれも直後のoutと組み合わせた表現があるので、文意から判断する必要がある。主語the Urban Development Committee「都市開発委員会」と目的語an inquiry「調査、照会、審理」を / Bellsは現在、業界第３位の玩具メーカーだが、最近は魅力ある新製品がなく、昨年１年間で売上高は２０％落ち込んだ。Toy Animationはマンガの人気キャラクター数件の独占使用権を持っており、Bells経営陣は若い消費者たちを惹きつける / タイトルのProduct Testers Wantedから、すぐに正解がわかる。製品テストをしてくれる人を募集しているのだから、(C)以外は文意に合わない。 / 一般の人に家庭用清掃用品のテストを行ってもらうのだから、答えは(C)の「家庭で」。文中に何度もhouseholdという単語が出てきていることからも推測できるだろう。 / (D) テストを回収してくれる人を見つけること / 社員が各自のコンピュータで行っていることすべてを、実質的にモニターできるソフトウェアが開発された。個人用メールアカウントへのアクセスを禁止するものもあれば、メールや作業ファイルの中から特定のキーワードを探し出して、違反をチェックするものもあ / リスニングテストでは、口頭の英語をどれだけ理解できるかが試されます。このセクション全体で約45分かかります。４つのPartに分かれており、それぞれに指示文があります。解答は、別紙の解答用紙にマークしなければなりません。解答を問題用紙に記入し / このテスト問題は、あなたの英語言語能力を判定するためのものです。テスト問題にはリスニングとリーディングの２つのセクションがあります。答えはすべて別紙の解答用紙にマークしてください。それぞれの問題について、選択肢の中から最も適切な答えを選び、 / テストの途中で保存することもできます。テスト終了時には予想スコアが算出されます。</td><td>found in the code only</td><td>nothing in the code refers to it</td></tr><tr><td>The latest model cell phones will be [available] next week. / 私はそれを徹底的にテストした。 / …を搾取する，食い物にする；…を開発する，利用する / 参加者はすべてドーピングテストを強制的に受ける必要がある。 / 発達，発展；開発；進展 / 彼女はクラスの者のテストを集めた。 / テストを受ける前にその課の復習をした。 / 会社は新しい薬を開発する計画を明らかにした。 / さらに、本コンテストの優勝者は50万円の賞金を獲得いたします。 / The latest model cell phones will be \[available] next week. / I \[reviewed] the lesson before I took the test. / The secretary carefully prepared the \[documents] for the meeting. / The secretary carefully prepared the [documents] for the meeting. / secretary / 彼は交通事故にあったという事実を隠していた。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>都市開発委員会は、通勤に焦点を当てた都市交通計画の調査を行った。 / は次の記事に関するものです。
+
+企業は社員のネット利用を監視へ
+
+職場で受信する電子メールは、もはやあなた個人のものではない。さらに、どのくらいの時間あなたが特定のウェブサイトを閲覧していたかも、上司は正確にわかるようになる。法的、金銭的リスクをもたらすような機密資料やコンテンツを送付している可能性は言うまでもなく、社員が就業時間中にネットサーフィンしたり、私用メールを送ったりしていることから、多くの企業が、コンピュータ使用に関する会社規則の遵守を社員に徹底するための対策を講じつつある。
+
+社員が各自のコンピュータで行っていることすべてを、実質的にモニターできるソフトウェアが開発された。個人用メールアカウントへのアクセスを禁止するものもあれば、メールや作業ファイルの中から特定のキーワードを探し出して、違反をチェックするものもある。職場で絶えず見張られているのは愉快なことではないが、インターネットサーフィンはいまや人々のお気に入りの娯楽のひとつであるため、企業側としてもそれに浪費される就労時間を大目に見るようなぜい沢はできない。むろん、こうしたデバイスの導入費用は安くはないが、多くの企業がこのような方法でコンピュータの正しい使用方法を社員に強要する以外、ほかに選択肢はないと考えている。 / は次の２つの文書に関するものです。
+
+社内メモ
+
+宛先：    Steven Kirby調達部長
+差出人:   Chris Martin
+日付：    ４月１９日
+件名：    Roth Wineryとの新規ビジネスについて（有機野菜）
+
+昨日、Roth Wineryの営業部長Alvin Roth氏と面談しましたので、その結果を報告します。
+
+1. Roth Winery Inc.の概要
+- １９７０年創業、資本金１０万ドル
+- Napa Valleyにある家族経営の小規模ワイナリー
+- 社長はAlvin氏の父親のDavid A. Roth氏
+- 生産しているのは、カベルネ・ソーヴィニヨンとメルロの２種のみ。年間生産量はそれぞれ８００ケース前後。
+- 生産量は少ないが、個性的なフレーバーと高い品質で有名。
+
+2. Roth Wineryの有機野菜事業
+敷地内で営業するオーガニック・レストラン用に野菜を自家栽培していたのが始まり。栽培品目の増加に伴い作付面積と生産量が拡大、約１年前から新規ビジネスとして余剰分を第３者(主に地元の高級レストラン)に販売し始めた。だが、受注が一定でないため、定期的に一括買い上げできる取引先を探している。
+特記事項：Roth社の有機野菜部門では、現在、ジャム、瓶詰め野菜、ドレッシングなど生鮮野菜以外の製品も開発中。
+
+3. 契約条件案
+Roth社側は、余剰生産分の一括買い上げを希望。
+Fine Food Marketとしては、Roth社と独占契約を締結し、生鮮野菜以外の製品の商品化やマーケティングについても協力したいと提案。これについては、協力の枠組みについて大筋で内諾を得た。
+
+高級志向の消費者をターゲットとするわれわれのスーパーマーケットでは、有機栽培の高級野菜は常に商品が不足気味の状態にあります。Roth Wineryは高級ワインのイメージから消費者の好感度が非常に高い会社であり、同社との取引によってわが社のイメージもさらにアップします。独占契約については今後さらに詰めていく必要がありますが、Roth社との取引関係の第一歩として、とりあえず野菜の一括買い上げ契約を結ぶべきだと思います。これについては、売買契約書の概要を別添しますので、ご承認いただければ幸いです。
+
+Chris Martin / 正解　(B)
+
+質問はHow muchで始まり、新モデル発売に要したコストの金額をたずねている。正解の(B)は通貨単位が省略されているためややわかりづらいが、(A)は開発期間、(C)は開発にかかわった技術者の数を答えているので、消去法により正解を引き出すことができる。 / 正解　(B)
+
+Whichを使ってclinical test「臨床試験」用に担当教授が必要としているデータについてたずねている。(A)はclinicという言葉がまぎらわしいので注意。(C)は一見正解ふうだが、答えが臨床試験に関係するデータではないので不正解。質問の内容の答えは指示書に書いてあると指摘している(B)が正解。 / リスニングテスト
+
+リスニングテストでは、口頭の英語をどれだけ理解できるかが試されます。このセクション全体で約45分かかります。４つのPartに分かれており、それぞれに指示文があります。解答は、別紙の解答用紙にマークしなければなりません。解答を問題用紙に記入しないでください。 / リーディングテスト
+
+リーディングテストでは、様々な問題文を読み、異なるタイプの質問に解答していきます。このセクション全体の制限時間は約75分です。３つのPartに分かれており、それぞれに指示文があります。制限時間内にできるだけ多く解答するようにしてください。
+
+解答は、別紙の解答用紙にマークしなければなりません。解答を問題用紙に記入しないでください。 / テスト全体についての指示
+
+このテスト問題は、あなたの英語言語能力を判定するためのものです。テスト問題にはリスニングとリーディングの２つのセクションがあります。答えはすべて別紙の解答用紙にマークしてください。それぞれの問題について、選択肢の中から最も適切な答えを選び、選択した答えのアルファベットを塗りつぶしてください。解答を修正する場合は、前の解答を完全に消してから新しい解答をマークしてください。 / PART 1
+
+Directions: For each question in this part, you will hear four statements about a picture in your test book. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.
+
+Example
+
+Sample Answer 
+(A) (B) \[(C)] (D)
+
+Statement (C), &quot;They&#x27;re standing near the table,&quot; is the best description of the picture, so you should select answer (C) and mark it on your answer sheet. / Part 2
+
+Directions: You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.
+
+Example
+
+Sample Answer 
+(A) \[(B)] (C)
+
+You will hear:
+  Where is the meeting room?
+
+You will also hear:
+　(A) To meet the new director.
+　(B) It&#x27;s the first room on the right.
+　(C) Yes, at two o&#x27;clock.
+
+The best response to the question &quot;Where is the meeting room?&quot; is choice (B), &quot;It&#x27;s the first room on the right,&quot; so (B) is the correct answer. You should mark answer (B) on your answer sheet. / Part 3
+
+Directions: You will hear some conversations between two people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C) or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time. / Part 4
+
+Directions: You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C) or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time. / LISTENING TEST
+
+In the Listening test, you will be asked to demonstrate how well you understand spoken English. The entire Listening test will last approximately 45 minutes. There are four parts, and directions are given for each part. You must mark your answers on the separate answer sheet. Do not write your answers in your test book.</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>研究開発 / 政府開発援助 / 経済協力開発機構 / 欧州を中心に日・米を含む30か国の先進国が加盟する国際機関。経済、貿易、開発援助などに関する政策提言などを行っている。1961年発足。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>先進工業国の政府および政府機関が開発途上国の経済・社会の発展、福祉の向上を支援する資金・技術両面の援助。 / 2200のTOEIC(R)テスト試験対策向け重要単語および熟語を収録した単語帳です。 / I [reviewed] the lesson before I took the test.</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>TOEIC(R)テストに頻出する基本的な単語がしっかり学習できます。 / TOEIC(R)テスト初級レベルのよく出る重要単語がしっかり学習できます。 / TOEIC(R)テスト中級レベルにかかせない必須単語がしっかり学習できます。 / どのレベルの学習者にも必要なTOEIC(R)テスト対策用に必須な熟語200が学習できます。 / TOEIC(R)テスト上級レベルでハイスコアを目指すための重要単語がしっかり学習できます。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>単語力強化レッスンは、TOEIC(R)テスト対策として必須な語彙力を身につけるためのレッスンモードです。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>模擬試験は本番と同様の問題構成（200問・２時間）のテストです。終了時には予想スコアが算出されます。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr><tr><td>実力診断は短時間であなたの実力を測るミニテストです。リスニングセクションとリーディングセクション合わせて20問が出題されます。</td><td>found in the code only</td><td>no way to trigger it was found</td></tr></tbody></table></div><h3>Hidden-content scan</h3><p>60 debug-keyword strings; 25 menu-like string tables; 0 overlays never seen loading in play; 276 scene ids the code never requests.</p><h3>Button combinations</h3><p>5 places read the buttons; 2 button combinations and 1 sequences are tested in code, 3 look unusual.</p><h3>Passwords and codes</h3><p>1 strong and 1 weaker typed-code candidates, 0 hashed comparisons (0 recovered), 1 button sequences, 0 entry character sets; 0 codes tried in the emulator.</p><h3>Save routines</h3><p>From the code: device EEPROM_64KBITS, container guess <code>new</code>, checksums <code>crc32-posix(init=?,xorout=1)</code> (2 checksum routines).</p></section>
+<h2 id="cartridge">Cartridge</h2><dl class='kv'><dt>Catalogue name</dt><dd>Gakken DS - Shin TOEIC Test Kanzen Kouryaku (Japan)</dd><dt>Region</dt><dd>Japan</dd><dt>Revision</dt><dd>0</dd><dt>Header title</dt><dd><code>GAKKEN_TOEIC</code></dd><dt>Game code</dt><dd><code>YTOJ</code> · <a href='../families/index.html#YTO'>other releases</a></dd><dt>Maker code</dt><dd><code>4A</code></dd><dt>Image id</dt><dd><code>YTOJ-r0-b106198b23d1f8a9</code> <span class='meta'>(SHA-256 prefix <code>b106198b23d1f8a9</code>)</span></dd><dt>Image size</dt><dd>64.0 MiB</dd><dt>Header capacity / used</dt><dd>64.0 MiB · 64.0 MiB used</dd><dt>Hardware</dt><dd>Nintendo DS</dd><dt>ARM9 program</dt><dd>entry <code>0x02000800</code> · RAM <code>0x02000000</code> · 1,669,816 B</dd><dt>ARM7 program</dt><dd>entry <code>0x02380000</code> · RAM <code>0x02380000</code> · 158,024 B</dd><dt>Filesystem</dt><dd>3,771 files in 1 directories (file names are not published)</dd></dl>
+<h2 id="code">Code and SDK</h2><dl class='kv'><dt>Decompile</dt><dd><span class='badge badge-emerald'>quality check passed</span> 2,100 functions</dd><dt>NitroSDK</dt><dd><a href='../engines/sdk-4.0.30000.html'><code>4.0.30000</code></a></dd><dt>SDK version strings</dt><dd>4.0.30000 · RELEASE</dd><dt>Middleware and SDK libraries</dt><dd><a href='../engines/lib-sdk-nintendo-backup.html'><code>SDK+NINTENDO:BACKUP</code></a>, <a href='../engines/lib-sdk-zi-corporation-scrlib.html'><code>SDK+Zi Corporation:SCRLIB</code></a></dd><dt>Engine and middleware formats</dt><dd><a href='../engines/crate-nds-media.html'><code>nds-media</code></a> (3,557)</dd><dt>Functions named</dt><dd>557 of 2,915 (19.1%)</dd><dt>SDK functions identified</dt><dd>396 of 2,915</dd></dl>
+<h2 id="overlays">Overlays</h2><p class='meta'>No overlays: all code is in the main programs.</p>
+<h2 id="formats">Formats</h2><p class='meta'>3,771 cartridge files (3,785 including archive members). Compressed streams: <a href='../ndskit/formats/lz10.html'>lz10</a> 97.</p><div class='tablewrap'><table><thead><tr><th>NITRO format</th><th class='num'>Files</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>5</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>4</td></tr><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>4</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td></tr></tbody></table></div><h3>Asset decode coverage</h3><div class='grid'><div class='card'><div class='val'>3,786</div><div class='lbl'>asset objects</div></div><div class='card'><div class='val'>3,573</div><div class='lbl'>decoded</div></div><div class='card'><div class='val'>0</div><div class='lbl'>failed</div></div><div class='card'><div class='val'>213</div><div class='lbl'>not supported yet</div></div><div class='card'><div class='val'>3,573</div><div class='lbl'>re-encodes matching the original bytes</div></div></div><div class='tablewrap'><table><thead><tr><th>Format</th><th class='num'>Objects</th><th class='num'>Decoded</th><th class='num'>Framed only</th><th class='num'>Failed</th><th class='num'>Unsupported</th><th class='num'>Re-encode matches</th><th class='num'>Re-encode mismatches</th></tr></thead><tbody><tr><td><a href='../ndskit/formats/adx.html'>ADX</a></td><td class='num'>3,557</td><td class='num'>3,557</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>3,557</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/swar.html'>SWAR</a></td><td class='num'>5</td><td class='num'>5</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>5</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sbnk.html'>SBNK</a></td><td class='num'>4</td><td class='num'>4</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>4</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sseq.html'>SSEQ</a></td><td class='num'>4</td><td class='num'>4</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>4</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/banner.html'>BANNER</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/sdat.html'>SDAT</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr><tr><td><a href='../ndskit/formats/ssar.html'>SSAR</a></td><td class='num'>1</td><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td></tr></tbody></table></div><p class='meta'><b>Objects</b> = decoded + framed only + failed + unsupported. <b>Decoded</b>: parsed into a typed model. <b>Framed only</b>: recognised by its NITRO frame, contents not modelled. <b>Failed</b>: recognised, but parsing or export failed. <b>Re-encode matches / mismatches</b>: objects written back by ndskit and compared with the original bytes; this check also runs where export failed, so it can exceed the decoded count.</p><p class='meta'>213 objects are data no ndskit format recognises yet. Machine-checked by ndskit; decoded assets are not published.</p>
+<h2 id="rebuild">Rebuild</h2><dl class='kv'><dt>Unpack and repack (stored bytes)</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Every object through its writer</dt><dd><span class='badge badge-emerald'>byte-identical</span></dd><dt>Writers</dt><dd>3,572 of 3,572 objects exact</dd><dt>Re-encoded streams</dt><dd>lz10 97/97 exact</dd></dl>
+<h2 id="play">Emulator play</h2><dl class='kv'><dt>Automated play-through</dt><dd>reached title, menu, deep · 11 distinct screens · 7,414 frames</dd><dt>Exploration play</dt><dd>13 episodes · 19 distinct screens · 2 emulated minutes · 0 overlays seen</dd></dl>
+<h2 id="remnants">Development remnants</h2><div class='tablewrap'><table><thead><tr><th>Category</th><th>Where it comes from</th><th class='num'>Count</th><th class='num'>Code modules</th></tr></thead><tbody><tr><td>Debug text, print formats and assertions</td><td>Common across many titles</td><td class='num'>2</td><td class='num'>1</td></tr><tr><td>Debug text, print formats and assertions</td><td>This title only</td><td class='num'>2</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>SDK or middleware code</td><td class='num'>19</td><td class='num'>1</td></tr><tr><td>Toolchain, SDK and middleware build strings</td><td>Shared by a few titles</td><td class='num'>8</td><td class='num'>1</td></tr></tbody></table></div><p class='meta'>Counts only; the contents (names, paths, version-control ids, comments) are not published. <a href='../about.html'>Categories</a>.</p>
+<h2 id="other-releases">Other releases</h2><ul class='tight'><li><a href='../titles/YTOJ-r1-daafbd62165c4848.html'>Gakken DS - Shin TOEIC Test Kanzen Kouryaku</a> <span class='badge badge-slate'>Japan</span> <span class='badge badge-blue'>Rev 1</span></li></ul>
+</main>
+  <footer>ndskit DS Reference &middot; <a href="https://github.com/JidouGhost-TL/ndskit">this site's repository on GitHub</a> &middot; A generated
+  reference to the Nintendo DS library and to the formats the ndskit tools read.
+  No ROM data, game files or save files are distributed.</footer>
+</body>
+</html>
